@@ -1,0 +1,246 @@
+{
+  "records_count": 40,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    }
+  ]
+}

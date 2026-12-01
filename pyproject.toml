@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eurusd-h1-ml-research"
+version = "0.1.0"
+description = "Leakage-aware EURUSD H1 multi-factor ML research for MetaTrader 5"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+ml = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyarrow>=18",
+  "scikit-learn>=1.5",
+  "xgboost>=2.1",
+  "catboost>=1.2.8",
+  "lightgbm>=4.5",
+  "torch>=2.6",
+  "lightning>=2.5",
+  "pytorch-forecasting>=1.4",
+  "onnx>=1.17",
+  "onnxruntime>=1.20",
+  "onnxmltools>=1.13",
+]
+
+[project.scripts]
+ml-research = "ml_research.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ml_research*"]

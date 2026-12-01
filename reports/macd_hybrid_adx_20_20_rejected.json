@@ -1,0 +1,33 @@
+{
+  "status": "rejected_by_expert_on_init",
+  "attempted_runs": [
+    {
+      "run_id": "7705908202783014498",
+      "period": "2023"
+    },
+    {
+      "run_id": "7705908229247264633",
+      "period": "2024"
+    },
+    {
+      "run_id": "7705908255265188840",
+      "period": "2025"
+    },
+    {
+      "run_id": "7705909184902194100",
+      "period": "2023_repeat"
+    }
+  ],
+  "configuration": {
+    "symbol": "EURUSD",
+    "timeframe": "H1",
+    "model": "real ticks",
+    "execution_delay_ms": 100,
+    "TrendADXMin": 20.0,
+    "RangeADXMax": 20.0
+  },
+  "journal_evidence": "tester stopped because OnInit reports incorrect input parameters; no MACD_STUDY completion counters were emitted for the rejected attempts.",
+  "report_handling": "The MCP tester_get_report endpoint returned stale prior metrics while echoing the new run_id. Those metrics are not valid for these runs and were excluded from the study.",
+  "reason": "ValidParameters requires TrendADXMin > RangeADXMax.",
+  "resolution": "The allowed low-trend comparison used TrendADXMin=20 and RangeADXMax=15. This changes both parameters and is not an isolated threshold test."
+}

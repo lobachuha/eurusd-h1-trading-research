@@ -1,0 +1,155 @@
+{
+  "study": "EURUSD H1 ARMA(1,1) signal-filter screening",
+  "source": "/Users/user/Documents/test folder/mql algoritm/reports/eurusd_h1_2022_2025.json",
+  "data": {
+    "bars": 19148,
+    "first": "2022-12-01T00:00:00",
+    "last": "2025-12-31T23:00:00",
+    "gaps_over_one_hour": 170,
+    "model": "ARMA(1,1) on log returns; conditional least squares",
+    "estimation_window_returns": 1000,
+    "refit": "first observed bar of each ISO week",
+    "commission_round_turn_usd_per_lot": 7.0,
+    "risk_percent": 0.5,
+    "initial_equity_usd_per_year": 10000.0,
+    "execution_model": "H1 OHLC screening; no 100 ms delay or tick path; no swap"
+  },
+  "forecasts": {
+    "count": 18147,
+    "unavailable_forecasts": 480,
+    "failed_weekly_refits": 4,
+    "csv": "/Users/user/Documents/test folder/mql algoritm/reports/arima_filter_forecasts.csv"
+  },
+  "metrics_by_variant_and_year": {
+    "baseline": {
+      "2023": {
+        "trades": 53,
+        "net_profit_after_commission_usd": -179.06,
+        "gross_profit_before_commission_usd": -97.93,
+        "estimated_commission_usd": 81.13,
+        "profit_factor": 0.8944,
+        "closed_trade_drawdown_percent": 4.9671,
+        "net_by_year_usd": -179.06
+      },
+      "2024": {
+        "trades": 53,
+        "net_profit_after_commission_usd": 8.44,
+        "gross_profit_before_commission_usd": 109.94,
+        "estimated_commission_usd": 101.5,
+        "profit_factor": 1.0051,
+        "closed_trade_drawdown_percent": 5.3381,
+        "net_by_year_usd": 8.44
+      },
+      "2025": {
+        "trades": 55,
+        "net_profit_after_commission_usd": -634.53,
+        "gross_profit_before_commission_usd": -553.75,
+        "estimated_commission_usd": 80.78,
+        "profit_factor": 0.6578,
+        "closed_trade_drawdown_percent": 11.1577,
+        "net_by_year_usd": -634.53
+      }
+    },
+    "arima": {
+      "2023": {
+        "trades": 15,
+        "net_profit_after_commission_usd": 263.92,
+        "gross_profit_before_commission_usd": 286.04,
+        "estimated_commission_usd": 22.12,
+        "profit_factor": 1.6713,
+        "closed_trade_drawdown_percent": 1.5068,
+        "net_by_year_usd": 263.92
+      },
+      "2024": {
+        "trades": 1,
+        "net_profit_after_commission_usd": -48.83,
+        "gross_profit_before_commission_usd": -46.52,
+        "estimated_commission_usd": 2.31,
+        "profit_factor": 0.0,
+        "closed_trade_drawdown_percent": 0.4883,
+        "net_by_year_usd": -48.83
+      },
+      "2025": {
+        "trades": 2,
+        "net_profit_after_commission_usd": 15.43,
+        "gross_profit_before_commission_usd": 18.23,
+        "estimated_commission_usd": 2.8,
+        "profit_factor": 1.2002,
+        "closed_trade_drawdown_percent": 0.7707,
+        "net_by_year_usd": 15.43
+      }
+    },
+    "zero": {
+      "2023": {
+        "trades": 0,
+        "net_profit_after_commission_usd": 0,
+        "gross_profit_before_commission_usd": 0,
+        "estimated_commission_usd": 0,
+        "profit_factor": null,
+        "closed_trade_drawdown_percent": 0.0,
+        "net_by_year_usd": 0
+      },
+      "2024": {
+        "trades": 0,
+        "net_profit_after_commission_usd": 0,
+        "gross_profit_before_commission_usd": 0,
+        "estimated_commission_usd": 0,
+        "profit_factor": null,
+        "closed_trade_drawdown_percent": 0.0,
+        "net_by_year_usd": 0
+      },
+      "2025": {
+        "trades": 0,
+        "net_profit_after_commission_usd": 0,
+        "gross_profit_before_commission_usd": 0,
+        "estimated_commission_usd": 0,
+        "profit_factor": null,
+        "closed_trade_drawdown_percent": 0.0,
+        "net_by_year_usd": 0
+      }
+    }
+  },
+  "pooled_metrics_by_variant": {
+    "baseline": {
+      "trades": 161,
+      "net_profit_after_commission_usd": -805.15,
+      "gross_profit_before_commission_usd": -541.74,
+      "estimated_commission_usd": 263.41,
+      "profit_factor": 0.8457,
+      "closed_trade_drawdown_percent": 4.4515,
+      "net_by_year_usd": -805.15,
+      "profitable_years": 1
+    },
+    "arima": {
+      "trades": 18,
+      "net_profit_after_commission_usd": 230.52,
+      "gross_profit_before_commission_usd": 257.75,
+      "estimated_commission_usd": 27.23,
+      "profit_factor": 1.4441,
+      "closed_trade_drawdown_percent": 0.5023,
+      "net_by_year_usd": 230.52,
+      "profitable_years": 2
+    },
+    "zero": {
+      "trades": 0,
+      "net_profit_after_commission_usd": 0,
+      "gross_profit_before_commission_usd": 0,
+      "estimated_commission_usd": 0,
+      "profit_factor": null,
+      "closed_trade_drawdown_percent": 0.0,
+      "net_by_year_usd": 0,
+      "profitable_years": 0
+    }
+  },
+  "development_gate": {
+    "criteria": "net>0; PF>1; closed-trade DD<=10% each year; positive in >=2 years",
+    "arima_pass": true,
+    "mt5_followup_authorized_by_gate": true
+  },
+  "limitations": [
+    "OHLC screening is not a tick-accurate MetaTrader backtest.",
+    "The 100 ms execution delay and swap are unavailable in source data.",
+    "Closed-trade drawdown differs from Strategy Tester equity drawdown.",
+    "The 2026 period was not loaded or evaluated."
+  ]
+}

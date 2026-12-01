@@ -1,0 +1,1019 @@
+{
+  "date": "2026-11-08",
+  "symbol": "EURUSD",
+  "timeframe": "H1",
+  "model": "real ticks",
+  "deposit_usd": 10000,
+  "leverage": "1:100",
+  "risk_percent": 0.5,
+  "execution_delay_ms": 100,
+  "optimization": false,
+  "commission_study": "omitted by request",
+  "journal_marker_count": 15,
+  "runs": [
+    {
+      "strategy": "cycle1_hybrid",
+      "year": 2023,
+      "valid": true,
+      "run_id": "7705924390297371317",
+      "profit": 899.43,
+      "gross_profit": 3175.77,
+      "gross_loss": 2276.34,
+      "profit_factor": 1.3951,
+      "trades": 75,
+      "equity_dd_pct": 4.6,
+      "trend": {
+        "completed": 74,
+        "wins": 32,
+        "losses": 42,
+        "pnl": 952.88,
+        "pf": "1.4278",
+        "dd_usd": 471.36,
+        "dd_pct": 4.3164
+      },
+      "range": {
+        "completed": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -47.32,
+        "pf": "0.0000",
+        "dd_usd": 47.32,
+        "dd_pct": 0.4732
+      }
+    },
+    {
+      "strategy": "cycle1_trend_only",
+      "year": 2023,
+      "valid": true,
+      "run_id": "7705924648321708573",
+      "profit": 946.48,
+      "gross_profit": 3180.41,
+      "gross_loss": 2233.93,
+      "profit_factor": 1.4237,
+      "trades": 74,
+      "equity_dd_pct": 4.58,
+      "trend": {
+        "completed": 74,
+        "wins": 32,
+        "losses": 42,
+        "pnl": 952.62,
+        "pf": "1.4268",
+        "dd_usd": 470.46,
+        "dd_pct": 4.3095
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_range_only",
+      "year": 2023,
+      "valid": true,
+      "run_id": "7705924653584084011",
+      "profit": -47.32,
+      "gross_profit": 0,
+      "gross_loss": 47.32,
+      "profit_factor": 0.0,
+      "trades": 1,
+      "equity_dd_pct": 0.47,
+      "trend": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      },
+      "range": {
+        "completed": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -47.32,
+        "pf": "0.0000",
+        "dd_usd": 47.32,
+        "dd_pct": 0.4732
+      }
+    },
+    {
+      "strategy": "cycle1_hybrid",
+      "year": 2024,
+      "valid": true,
+      "run_id": "7705924893347609033",
+      "profit": -239.42,
+      "gross_profit": 2629.98,
+      "gross_loss": 2869.4,
+      "profit_factor": 0.9166,
+      "trades": 87,
+      "equity_dd_pct": 7.8,
+      "trend": {
+        "completed": 87,
+        "wins": 28,
+        "losses": 59,
+        "pnl": -230.5,
+        "pf": "0.9195",
+        "dd_usd": 741.03,
+        "dd_pct": 7.1725
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_hybrid",
+      "year": 2025,
+      "valid": true,
+      "run_id": "7705924913642498306",
+      "profit": -791.46,
+      "gross_profit": 2248.02,
+      "gross_loss": 3039.48,
+      "profit_factor": 0.7396,
+      "trades": 92,
+      "equity_dd_pct": 12.72,
+      "trend": {
+        "completed": 92,
+        "wins": 26,
+        "losses": 66,
+        "pnl": -786.39,
+        "pf": "0.7410",
+        "dd_usd": 1245.18,
+        "dd_pct": 12.4518
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_trend_only",
+      "year": 2024,
+      "valid": true,
+      "run_id": "7705924929455081099",
+      "profit": -239.42,
+      "gross_profit": 2629.98,
+      "gross_loss": 2869.4,
+      "profit_factor": 0.9166,
+      "trades": 87,
+      "equity_dd_pct": 7.8,
+      "trend": {
+        "completed": 87,
+        "wins": 28,
+        "losses": 59,
+        "pnl": -230.5,
+        "pf": "0.9195",
+        "dd_usd": 741.03,
+        "dd_pct": 7.1725
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_trend_only",
+      "year": 2025,
+      "valid": true,
+      "run_id": "7705924952276836990",
+      "profit": -791.46,
+      "gross_profit": 2248.02,
+      "gross_loss": 3039.48,
+      "profit_factor": 0.7396,
+      "trades": 92,
+      "equity_dd_pct": 12.72,
+      "trend": {
+        "completed": 92,
+        "wins": 26,
+        "losses": 66,
+        "pnl": -786.39,
+        "pf": "0.7410",
+        "dd_usd": 1245.18,
+        "dd_pct": 12.4518
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_range_only",
+      "year": 2024,
+      "valid": true,
+      "run_id": "7705924967662947121",
+      "profit": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null,
+      "trades": 0,
+      "equity_dd_pct": null,
+      "trend": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle1_range_only",
+      "year": 2025,
+      "valid": true,
+      "run_id": "7705924981027411467",
+      "profit": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null,
+      "trades": 0,
+      "equity_dd_pct": null,
+      "trend": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle2_trend_momentum",
+      "year": 2023,
+      "valid": true,
+      "run_id": "7705924999419198268",
+      "profit": -535.97,
+      "gross_profit": 8523.36,
+      "gross_loss": 9059.33,
+      "profit_factor": 0.9408,
+      "trades": 291,
+      "equity_dd_pct": 13.31,
+      "trend": {
+        "completed": 290,
+        "wins": 95,
+        "losses": 195,
+        "pnl": -463.39,
+        "pf": "0.9485",
+        "dd_usd": 1263.6,
+        "dd_pct": 12.4003
+      },
+      "range": {
+        "completed": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -47.32,
+        "pf": "0.0000",
+        "dd_usd": 47.32,
+        "dd_pct": 0.4732
+      }
+    },
+    {
+      "strategy": "cycle2_trend_momentum",
+      "year": 2024,
+      "valid": true,
+      "run_id": "7705925026446011672",
+      "profit": -954.09,
+      "gross_profit": 7474.38,
+      "gross_loss": 8428.47,
+      "profit_factor": 0.8868,
+      "trades": 273,
+      "equity_dd_pct": 14.42,
+      "trend": {
+        "completed": 273,
+        "wins": 86,
+        "losses": 187,
+        "pnl": -921.7,
+        "pf": "0.8904",
+        "dd_usd": 1389.52,
+        "dd_pct": 13.7636
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle2_trend_momentum",
+      "year": 2025,
+      "valid": true,
+      "run_id": "7705925045055324653",
+      "profit": -1445.14,
+      "gross_profit": 7345.93,
+      "gross_loss": 8791.07,
+      "profit_factor": 0.8356,
+      "trades": 277,
+      "equity_dd_pct": 17.05,
+      "trend": {
+        "completed": 277,
+        "wins": 84,
+        "losses": 193,
+        "pnl": -1417.26,
+        "pf": "0.8385",
+        "dd_usd": 1632.12,
+        "dd_pct": 16.1638
+      },
+      "range": {
+        "completed": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl": 0.0,
+        "pf": "0",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle3_range_no_macd",
+      "year": 2023,
+      "valid": true,
+      "run_id": "7705925071314235838",
+      "profit": 899.43,
+      "gross_profit": 3175.77,
+      "gross_loss": 2276.34,
+      "profit_factor": 1.3951,
+      "trades": 75,
+      "equity_dd_pct": 4.6,
+      "trend": {
+        "completed": 74,
+        "wins": 32,
+        "losses": 42,
+        "pnl": 952.88,
+        "pf": "1.4278",
+        "dd_usd": 471.36,
+        "dd_pct": 4.3164
+      },
+      "range": {
+        "completed": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl": -47.32,
+        "pf": "0.0000",
+        "dd_usd": 47.32,
+        "dd_pct": 0.4732
+      }
+    },
+    {
+      "strategy": "cycle3_range_no_macd",
+      "year": 2024,
+      "valid": true,
+      "run_id": "7705925095001225214",
+      "profit": -204.83,
+      "gross_profit": 2664.57,
+      "gross_loss": 2869.4,
+      "profit_factor": 0.9286,
+      "trades": 90,
+      "equity_dd_pct": 7.49,
+      "trend": {
+        "completed": 87,
+        "wins": 28,
+        "losses": 59,
+        "pnl": -230.5,
+        "pf": "0.9195",
+        "dd_usd": 741.03,
+        "dd_pct": 7.1725
+      },
+      "range": {
+        "completed": 3,
+        "wins": 3,
+        "losses": 0,
+        "pnl": 35.08,
+        "pf": "INF",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    },
+    {
+      "strategy": "cycle3_range_no_macd",
+      "year": 2025,
+      "valid": true,
+      "run_id": "7705925110676633605",
+      "profit": -669.97,
+      "gross_profit": 2401.46,
+      "gross_loss": 3071.43,
+      "profit_factor": 0.7819,
+      "trades": 94,
+      "equity_dd_pct": 11.52,
+      "trend": {
+        "completed": 92,
+        "wins": 26,
+        "losses": 66,
+        "pnl": -789.79,
+        "pf": "0.7426",
+        "dd_usd": 1250.11,
+        "dd_pct": 12.5011
+      },
+      "range": {
+        "completed": 2,
+        "wins": 2,
+        "losses": 0,
+        "pnl": 125.0,
+        "pf": "INF",
+        "dd_usd": 0.0,
+        "dd_pct": 0.0
+      }
+    }
+  ],
+  "development_candidates": [
+    {
+      "strategy": "cycle1_hybrid",
+      "years": [
+        {
+          "year": 2023,
+          "profit": 899.43,
+          "gross_profit": 3175.77,
+          "gross_loss": 2276.34,
+          "profit_factor": 1.3951,
+          "trades": 75,
+          "equity_dd_pct": 4.6,
+          "branch": {
+            "trend": {
+              "completed": 74,
+              "wins": 32,
+              "losses": 42,
+              "pnl": 952.88,
+              "pf": "1.4278",
+              "dd_usd": 471.36,
+              "dd_pct": 4.3164
+            },
+            "range": {
+              "completed": 1,
+              "wins": 0,
+              "losses": 1,
+              "pnl": -47.32,
+              "pf": "0.0000",
+              "dd_usd": 47.32,
+              "dd_pct": 0.4732
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "profit": -239.42,
+          "gross_profit": 2629.98,
+          "gross_loss": 2869.4,
+          "profit_factor": 0.9166,
+          "trades": 87,
+          "equity_dd_pct": 7.8,
+          "branch": {
+            "trend": {
+              "completed": 87,
+              "wins": 28,
+              "losses": 59,
+              "pnl": -230.5,
+              "pf": "0.9195",
+              "dd_usd": 741.03,
+              "dd_pct": 7.1725
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "profit": -791.46,
+          "gross_profit": 2248.02,
+          "gross_loss": 3039.48,
+          "profit_factor": 0.7396,
+          "trades": 92,
+          "equity_dd_pct": 12.72,
+          "branch": {
+            "trend": {
+              "completed": 92,
+              "wins": 26,
+              "losses": 66,
+              "pnl": -786.39,
+              "pf": "0.7410",
+              "dd_usd": 1245.18,
+              "dd_pct": 12.4518
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        }
+      ],
+      "total_tester_profit": -131.45,
+      "pooled_pf_from_report_gross": 0.9839,
+      "max_yearly_equity_dd_pct": 12.72,
+      "positive_years": 1,
+      "gate": {
+        "positive_total_profit": false,
+        "pooled_pf_gt_1": false,
+        "yearly_equity_dd_le_10": false,
+        "positive_profit_at_least_two_years": false
+      },
+      "candidate": false
+    },
+    {
+      "strategy": "cycle1_trend_only",
+      "years": [
+        {
+          "year": 2023,
+          "profit": 946.48,
+          "gross_profit": 3180.41,
+          "gross_loss": 2233.93,
+          "profit_factor": 1.4237,
+          "trades": 74,
+          "equity_dd_pct": 4.58,
+          "branch": {
+            "trend": {
+              "completed": 74,
+              "wins": 32,
+              "losses": 42,
+              "pnl": 952.62,
+              "pf": "1.4268",
+              "dd_usd": 470.46,
+              "dd_pct": 4.3095
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "profit": -239.42,
+          "gross_profit": 2629.98,
+          "gross_loss": 2869.4,
+          "profit_factor": 0.9166,
+          "trades": 87,
+          "equity_dd_pct": 7.8,
+          "branch": {
+            "trend": {
+              "completed": 87,
+              "wins": 28,
+              "losses": 59,
+              "pnl": -230.5,
+              "pf": "0.9195",
+              "dd_usd": 741.03,
+              "dd_pct": 7.1725
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "profit": -791.46,
+          "gross_profit": 2248.02,
+          "gross_loss": 3039.48,
+          "profit_factor": 0.7396,
+          "trades": 92,
+          "equity_dd_pct": 12.72,
+          "branch": {
+            "trend": {
+              "completed": 92,
+              "wins": 26,
+              "losses": 66,
+              "pnl": -786.39,
+              "pf": "0.7410",
+              "dd_usd": 1245.18,
+              "dd_pct": 12.4518
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        }
+      ],
+      "total_tester_profit": -84.4,
+      "pooled_pf_from_report_gross": 0.9896,
+      "max_yearly_equity_dd_pct": 12.72,
+      "positive_years": 1,
+      "gate": {
+        "positive_total_profit": false,
+        "pooled_pf_gt_1": false,
+        "yearly_equity_dd_le_10": false,
+        "positive_profit_at_least_two_years": false
+      },
+      "candidate": false
+    },
+    {
+      "strategy": "cycle1_range_only",
+      "years": [
+        {
+          "year": 2023,
+          "profit": -47.32,
+          "gross_profit": 0,
+          "gross_loss": 47.32,
+          "profit_factor": 0.0,
+          "trades": 1,
+          "equity_dd_pct": 0.47,
+          "branch": {
+            "trend": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            },
+            "range": {
+              "completed": 1,
+              "wins": 0,
+              "losses": 1,
+              "pnl": -47.32,
+              "pf": "0.0000",
+              "dd_usd": 47.32,
+              "dd_pct": 0.4732
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "profit": 0.0,
+          "gross_profit": 0,
+          "gross_loss": 0,
+          "profit_factor": null,
+          "trades": 0,
+          "equity_dd_pct": null,
+          "branch": {
+            "trend": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "profit": 0.0,
+          "gross_profit": 0,
+          "gross_loss": 0,
+          "profit_factor": null,
+          "trades": 0,
+          "equity_dd_pct": null,
+          "branch": {
+            "trend": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        }
+      ],
+      "total_tester_profit": -47.32,
+      "pooled_pf_from_report_gross": 0.0,
+      "max_yearly_equity_dd_pct": 0.47,
+      "positive_years": 0,
+      "gate": {
+        "positive_total_profit": false,
+        "pooled_pf_gt_1": false,
+        "yearly_equity_dd_le_10": true,
+        "positive_profit_at_least_two_years": false
+      },
+      "candidate": false
+    },
+    {
+      "strategy": "cycle2_trend_momentum",
+      "years": [
+        {
+          "year": 2023,
+          "profit": -535.97,
+          "gross_profit": 8523.36,
+          "gross_loss": 9059.33,
+          "profit_factor": 0.9408,
+          "trades": 291,
+          "equity_dd_pct": 13.31,
+          "branch": {
+            "trend": {
+              "completed": 290,
+              "wins": 95,
+              "losses": 195,
+              "pnl": -463.39,
+              "pf": "0.9485",
+              "dd_usd": 1263.6,
+              "dd_pct": 12.4003
+            },
+            "range": {
+              "completed": 1,
+              "wins": 0,
+              "losses": 1,
+              "pnl": -47.32,
+              "pf": "0.0000",
+              "dd_usd": 47.32,
+              "dd_pct": 0.4732
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "profit": -954.09,
+          "gross_profit": 7474.38,
+          "gross_loss": 8428.47,
+          "profit_factor": 0.8868,
+          "trades": 273,
+          "equity_dd_pct": 14.42,
+          "branch": {
+            "trend": {
+              "completed": 273,
+              "wins": 86,
+              "losses": 187,
+              "pnl": -921.7,
+              "pf": "0.8904",
+              "dd_usd": 1389.52,
+              "dd_pct": 13.7636
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "profit": -1445.14,
+          "gross_profit": 7345.93,
+          "gross_loss": 8791.07,
+          "profit_factor": 0.8356,
+          "trades": 277,
+          "equity_dd_pct": 17.05,
+          "branch": {
+            "trend": {
+              "completed": 277,
+              "wins": 84,
+              "losses": 193,
+              "pnl": -1417.26,
+              "pf": "0.8385",
+              "dd_usd": 1632.12,
+              "dd_pct": 16.1638
+            },
+            "range": {
+              "completed": 0,
+              "wins": 0,
+              "losses": 0,
+              "pnl": 0.0,
+              "pf": "0",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        }
+      ],
+      "total_tester_profit": -2935.2,
+      "pooled_pf_from_report_gross": 0.8883,
+      "max_yearly_equity_dd_pct": 17.05,
+      "positive_years": 0,
+      "gate": {
+        "positive_total_profit": false,
+        "pooled_pf_gt_1": false,
+        "yearly_equity_dd_le_10": false,
+        "positive_profit_at_least_two_years": false
+      },
+      "candidate": false
+    },
+    {
+      "strategy": "cycle3_range_no_macd",
+      "years": [
+        {
+          "year": 2023,
+          "profit": 899.43,
+          "gross_profit": 3175.77,
+          "gross_loss": 2276.34,
+          "profit_factor": 1.3951,
+          "trades": 75,
+          "equity_dd_pct": 4.6,
+          "branch": {
+            "trend": {
+              "completed": 74,
+              "wins": 32,
+              "losses": 42,
+              "pnl": 952.88,
+              "pf": "1.4278",
+              "dd_usd": 471.36,
+              "dd_pct": 4.3164
+            },
+            "range": {
+              "completed": 1,
+              "wins": 0,
+              "losses": 1,
+              "pnl": -47.32,
+              "pf": "0.0000",
+              "dd_usd": 47.32,
+              "dd_pct": 0.4732
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "profit": -204.83,
+          "gross_profit": 2664.57,
+          "gross_loss": 2869.4,
+          "profit_factor": 0.9286,
+          "trades": 90,
+          "equity_dd_pct": 7.49,
+          "branch": {
+            "trend": {
+              "completed": 87,
+              "wins": 28,
+              "losses": 59,
+              "pnl": -230.5,
+              "pf": "0.9195",
+              "dd_usd": 741.03,
+              "dd_pct": 7.1725
+            },
+            "range": {
+              "completed": 3,
+              "wins": 3,
+              "losses": 0,
+              "pnl": 35.08,
+              "pf": "INF",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "profit": -669.97,
+          "gross_profit": 2401.46,
+          "gross_loss": 3071.43,
+          "profit_factor": 0.7819,
+          "trades": 94,
+          "equity_dd_pct": 11.52,
+          "branch": {
+            "trend": {
+              "completed": 92,
+              "wins": 26,
+              "losses": 66,
+              "pnl": -789.79,
+              "pf": "0.7426",
+              "dd_usd": 1250.11,
+              "dd_pct": 12.5011
+            },
+            "range": {
+              "completed": 2,
+              "wins": 2,
+              "losses": 0,
+              "pnl": 125.0,
+              "pf": "INF",
+              "dd_usd": 0.0,
+              "dd_pct": 0.0
+            }
+          }
+        }
+      ],
+      "total_tester_profit": 24.63,
+      "pooled_pf_from_report_gross": 1.003,
+      "max_yearly_equity_dd_pct": 11.52,
+      "positive_years": 1,
+      "gate": {
+        "positive_total_profit": true,
+        "pooled_pf_gt_1": true,
+        "yearly_equity_dd_le_10": false,
+        "positive_profit_at_least_two_years": false
+      },
+      "candidate": false
+    }
+  ],
+  "all_runs_valid": true,
+  "holdout_2026": "not run: no development candidate passed the full predeclared gate",
+  "tick_data_quality": {
+    "tester_mode": "real ticks, journal phrase: generating based on real ticks",
+    "real_ticks_begin": "2023-01-02 00:00:00",
+    "2023": {
+      "processed_ticks": 21297131,
+      "generated_bars": 6207,
+      "reported_missing_real_tick_minute_bars": null,
+      "note": "queried journal showed no missing-minute count for this period"
+    },
+    "2024": {
+      "processed_ticks": 20410426,
+      "generated_bars": 6237,
+      "reported_missing_real_tick_minute_bars": null,
+      "note": "queried journal showed no missing-minute count for this period"
+    },
+    "2025": {
+      "processed_ticks": 20207761,
+      "generated_bars": 6200,
+      "reported_missing_real_tick_minute_bars": 599,
+      "total_minute_bars": 370639,
+      "missing_percent": 0.1616,
+      "note": "tester explicitly reports every-tick generation for minutes without real ticks"
+    },
+    "limitation": "processed_ticks is not a real-versus-generated split; no exact percent of generated tick events was exposed by the tester report"
+  },
+  "artifacts": {
+    "run_reports": "reports/macd_cycle*.json",
+    "input_snapshots": "reports/macd_research_inputs/*.set",
+    "tester_config_snapshots": "reports/macd_research_tester_configs/*.ini",
+    "full_tester_journal": "reports/macd_cycles_tester_journal_full.json",
+    "tick_quality_filtered_logs": "reports/macd_cycles_ticklog_*.json"
+  },
+  "development_gate_source": "docs/superpowers/specs/2026-11-08-macd-branch-cycles.md; the conditions came from the user-approved plan before testing and were copied into project documentation after execution.",
+  "performance_metric_basis": "Native Strategy Tester annual P/L, gross profit/loss PF and relative equity drawdown; no separate $7/lot commission estimate was charged or subtracted. Per-branch DEAL_PROFIT values exclude commission and swap.",
+  "holdout_decision": "No candidate met every development condition; reserved 2026 holdout and 1000 ms sensitivity were not run."
+}

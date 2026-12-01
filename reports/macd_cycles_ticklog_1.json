@@ -1,0 +1,12 @@
+{
+  "records_count": 1,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "12669 Mb available, 157 blocks set for ticks generating"
+    }
+  ]
+}

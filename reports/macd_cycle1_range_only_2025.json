@@ -1,0 +1,119 @@
+{
+  "cycle": "cycle1_range_only",
+  "year": 2025,
+  "expected_mode": 2,
+  "expected_variant": 0,
+  "set": "HybridMACD_C1_RangeOnly.set",
+  "run_id": "7705924981027411467",
+  "tester_window": {
+    "from_local": "2026-11-08T23:04:33",
+    "to_local": "2026-11-08T23:04:37"
+  },
+  "started": {
+    "ok": true,
+    "run_id": "7705924981027411467",
+    "status": "stopped",
+    "timed_out": false
+  },
+  "configuration": {
+    "run_id": "7705924981027411467",
+    "mql5_program_name": "HybridMACDResearch",
+    "mql5_program_path": "Experts\\HybridMACDResearch\\HybridMACDResearch.ex5",
+    "symbol": "EURUSD",
+    "period": "H1",
+    "tester_mode": "backtest",
+    "visual_mode": false,
+    "model": "real ticks",
+    "deposit": 10000.0,
+    "deposit_currency": "USD",
+    "leverage": "1:100",
+    "profit_in_pips": false,
+    "execution_delay": 100,
+    "date_from": "2025-01-01",
+    "date_to": "2026-01-01"
+  },
+  "report": {
+    "run_id": "7705924981027411467",
+    "generated_bars": 6200,
+    "generated_ticks": 20207761,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": 0.0,
+    "deals": 0,
+    "trades": 0
+  },
+  "journals": {
+    "init": {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=2 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    "summary": {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=0 orders=0 rejected=0 range_exits=0"
+    },
+    "branch_entries": {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=2 variant=0 trend_signals=0 trend_orders=0 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    "branch_stats": [
+      {
+        "code": 0,
+        "time": "2026.11.08 23:04:37.255",
+        "source": "Core 1",
+        "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+      },
+      {
+        "code": 0,
+        "time": "2026.11.08 23:04:37.255",
+        "source": "Core 1",
+        "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "checks": {
+      "report_id_matches": true,
+      "configuration_id_matches": true,
+      "init_mode_variant": true,
+      "init_symbol_timeframe": true,
+      "entry_mode_variant": true,
+      "configuration_matches": true,
+      "successful_status": true,
+      "branch_records_present": true,
+      "signals_match_branch_entries": true,
+      "orders_match_report_trades": true,
+      "completed_match_report_trades": true
+    },
+    "checked_at": "2026-11-08"
+  },
+  "branch_statistics": {
+    "trend": {
+      "completed": 0,
+      "wins": 0,
+      "losses": 0,
+      "pnl": 0.0,
+      "pf": "0",
+      "dd_usd": 0.0,
+      "dd_pct": 0.0
+    },
+    "range": {
+      "completed": 0,
+      "wins": 0,
+      "losses": 0,
+      "pnl": 0.0,
+      "pf": "0",
+      "dd_usd": 0.0,
+      "dd_pct": 0.0
+    }
+  },
+  "input_snapshot": "macd_research_inputs/HybridMACD_C1_RangeOnly.set",
+  "tester_config_snapshot": "macd_research_tester_configs/HybridMACD_2025.ini"
+}

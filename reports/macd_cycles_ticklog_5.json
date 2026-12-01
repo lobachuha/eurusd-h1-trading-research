@@ -1,0 +1,96 @@
+{
+  "records_count": 15,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 21297131 ticks, 6207 bars generated. Environment synchronized in 0:00:00.058. Test passed in 0:00:04.054 (including ticks preprocessing 0:00:01.736)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 21297131 ticks, 6207 bars generated. Test passed in 0:00:02.079."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 21297131 ticks, 6207 bars generated. Test passed in 0:00:01.685."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20410426 ticks, 6237 bars generated. Environment synchronized in 0:00:00.048. Test passed in 0:00:03.882 (including ticks preprocessing 0:00:01.630)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20207761 ticks, 6200 bars generated. Environment synchronized in 0:00:00.035. Test passed in 0:00:03.852 (including ticks preprocessing 0:00:01.699)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20410426 ticks, 6237 bars generated. Environment synchronized in 0:00:00.048. Test passed in 0:00:03.847 (including ticks preprocessing 0:00:01.546)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20207761 ticks, 6200 bars generated. Environment synchronized in 0:00:00.039. Test passed in 0:00:03.644 (including ticks preprocessing 0:00:01.511)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20410426 ticks, 6237 bars generated. Environment synchronized in 0:00:00.035. Test passed in 0:00:03.341 (including ticks preprocessing 0:00:01.546)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20207761 ticks, 6200 bars generated. Environment synchronized in 0:00:00.038. Test passed in 0:00:03.216 (including ticks preprocessing 0:00:01.519)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 21297131 ticks, 6207 bars generated. Environment synchronized in 0:00:00.034. Test passed in 0:00:05.146 (including ticks preprocessing 0:00:01.691)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20410426 ticks, 6237 bars generated. Environment synchronized in 0:00:00.035. Test passed in 0:00:04.956 (including ticks preprocessing 0:00:01.529)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20207761 ticks, 6200 bars generated. Environment synchronized in 0:00:00.035. Test passed in 0:00:05.164 (including ticks preprocessing 0:00:01.640)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 21297131 ticks, 6207 bars generated. Environment synchronized in 0:00:00.042. Test passed in 0:00:03.783 (including ticks preprocessing 0:00:01.573)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20410426 ticks, 6237 bars generated. Environment synchronized in 0:00:00.033. Test passed in 0:00:03.896 (including ticks preprocessing 0:00:01.539)."
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD,H1: 20207761 ticks, 6200 bars generated. Environment synchronized in 0:00:00.041. Test passed in 0:00:03.681 (including ticks preprocessing 0:00:01.521)."
+    }
+  ]
+}

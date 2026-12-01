@@ -1,0 +1,186 @@
+{
+  "records_count": 30,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=74 wins=32 losses=42 realized_profit=952.88 profit_factor=1.4278 closed_pnl_dd_usd=471.36 closed_pnl_dd_pct=4.3164"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=74 wins=32 losses=42 realized_profit=952.62 profit_factor=1.4268 closed_pnl_dd_usd=470.46 closed_pnl_dd_pct=4.3095"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=87 wins=28 losses=59 realized_profit=-230.50 profit_factor=0.9195 closed_pnl_dd_usd=741.03 closed_pnl_dd_pct=7.1725"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=92 wins=26 losses=66 realized_profit=-786.39 profit_factor=0.7410 closed_pnl_dd_usd=1245.18 closed_pnl_dd_pct=12.4518"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=87 wins=28 losses=59 realized_profit=-230.50 profit_factor=0.9195 closed_pnl_dd_usd=741.03 closed_pnl_dd_pct=7.1725"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=92 wins=26 losses=66 realized_profit=-786.39 profit_factor=0.7410 closed_pnl_dd_usd=1245.18 closed_pnl_dd_pct=12.4518"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=290 wins=95 losses=195 realized_profit=-463.39 profit_factor=0.9485 closed_pnl_dd_usd=1263.60 closed_pnl_dd_pct=12.4003"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=273 wins=86 losses=187 realized_profit=-921.70 profit_factor=0.8904 closed_pnl_dd_usd=1389.52 closed_pnl_dd_pct=13.7636"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=277 wins=84 losses=193 realized_profit=-1417.26 profit_factor=0.8385 closed_pnl_dd_usd=1632.12 closed_pnl_dd_pct=16.1638"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=74 wins=32 losses=42 realized_profit=952.88 profit_factor=1.4278 closed_pnl_dd_usd=471.36 closed_pnl_dd_pct=4.3164"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=87 wins=28 losses=59 realized_profit=-230.50 profit_factor=0.9195 closed_pnl_dd_usd=741.03 closed_pnl_dd_pct=7.1725"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=3 wins=3 losses=0 realized_profit=35.08 profit_factor=INF closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=92 wins=26 losses=66 realized_profit=-789.79 profit_factor=0.7426 closed_pnl_dd_usd=1250.11 closed_pnl_dd_pct=12.5011"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=2 wins=2 losses=0 realized_profit=125.00 profit_factor=INF closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    }
+  ]
+}

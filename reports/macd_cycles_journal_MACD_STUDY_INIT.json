@@ -1,0 +1,96 @@
+{
+  "records_count": 15,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=1 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=2 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=1 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=1 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=2 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=2 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=1 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=1 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=1 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=2 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=2 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=2 symbol=EURUSD timeframe=PERIOD_H1"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "provider": "U.S. Commodity Futures Trading Commission (CFTC)",
+  "dataset": "Traders in Financial Futures, futures only",
+  "endpoint": "https://publicreporting.cftc.gov/resource/gpe5-46if.csv",
+  "contract_market_code": "099741",
+  "contract_market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+  "instrument": "EUR futures positioning proxy; not spot EURUSD depth",
+  "license": "Public CFTC reporting data; cite CFTC; verify reuse terms for redistribution",
+  "research_use_authorized": true,
+  "frequency": "weekly",
+  "native_timezone": "America/New_York for the normal 15:30 ET release schedule",
+  "timestamp_policy": "The report date is Tuesday, not publication time. Derived available_at is delayed to 00:00 on the following Thursday (9 calendar days after report date) to remain after the usual Friday release and one-to-two-day holiday delays.",
+  "timestamps_normalized_to_bar_timezone": false,
+  "collection_method": "CFTC Socrata public API; CSV query filtered to contract 099741",
+  "historical_range": "2022-12-06 through 2026-10-27 report dates",
+  "limitations": [
+    "Weekly futures positioning is a slow sentiment proxy, not broker-specific spot order-book data.",
+    "The conservative availability timestamp uses a naive project-clock convention and must not be treated as timezone-qualified production data until the MT5 bar timezone is verified.",
+    "CFTC report values are current archives; confirm any historical corrections before final holdout evaluation."
+  ]
+}

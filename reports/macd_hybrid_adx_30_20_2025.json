@@ -1,0 +1,70 @@
+{
+  "run_id": "7705910431278143203",
+  "configuration": {
+    "symbol": "EURUSD",
+    "timeframe": "H1",
+    "period": "2025",
+    "from_date": "2025-01-01",
+    "to_date": "2026-01-01",
+    "model": "real ticks",
+    "execution_delay_ms": 100,
+    "optimization": false,
+    "deposit_usd": 10000,
+    "leverage": "1:100",
+    "spread": "Historical bid/ask spread from tick data; no fixed spread override"
+  },
+  "inputs": {
+    "EmaPeriod": 200,
+    "AdxPeriod": 14,
+    "TrendADXMin": 30.0,
+    "RangeADXMax": 20.0,
+    "MacdFast": 12,
+    "MacdSlow": 26,
+    "MacdSignal": 9,
+    "BandsPeriod": 20,
+    "BandsDeviation": 2.0,
+    "RsiPeriod": 14,
+    "RsiLow": 30.0,
+    "RsiHigh": 70.0,
+    "AtrPeriod": 14,
+    "StopATR": 1.5,
+    "TrendTargetR": 2.0,
+    "RiskPercent": 0.5,
+    "CommissionPerLotRoundTurnUSD": 7.0,
+    "MagicNumber": 2601102
+  },
+  "report": {
+    "generated_bars": 6200,
+    "generated_ticks": 20207761,
+    "trades": 42,
+    "deals": 84,
+    "profit_before_estimated_commission_usd": -888.34,
+    "profit_factor": 0.4368,
+    "expected_payoff_usd": null,
+    "max_relative_equity_drawdown_percent": 10.8,
+    "max_relative_equity_drawdown_usd": null
+  },
+  "cost_estimate": {
+    "deal_volume_lots": 17.2,
+    "round_turn_commission_rate_usd_per_lot": 7.0,
+    "estimated_commission_usd": 60.2,
+    "profit_less_estimated_commission_usd": -948.54,
+    "method": "Sum of logged buy/sell deal volumes multiplied by USD 3.50 per side/lot. Commission was not charged by the tester; estimated net is not a re-simulated equity curve."
+  },
+  "quality_notes": [
+    "Journal confirmed the EA initialized and completed the run; run_id in report matched requested run.",
+    "Tester selected real ticks. The 2025 journal reports 599 of 370639 M1 bars without real ticks and generated tick substitutions.",
+    "The returned report summary does not expose commission or swap as separate fields; commission estimate is illustrative."
+  ],
+  "compiler": {
+    "metaeditor_mql5_target": "x64",
+    "compile_errors": 0,
+    "compile_warnings": 0
+  },
+  "journal_summary": {
+    "signals": 42,
+    "accepted_order_requests": 42,
+    "rejected_requests": 0,
+    "range_exit_requests": 0
+  }
+}

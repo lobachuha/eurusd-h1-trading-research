@@ -1,0 +1,66 @@
+{
+  "records_count": 10,
+  "truncated": false,
+  "records": [
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.05.27 23:59 - real ticks absent for 599 minutes out of 1394 total minute bars within a day"
+    },
+    {
+      "code": 3,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "EURUSD : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 599 minutes of 370639 total minute bars, every tick generation used"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "isError": false,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n\"run_id\": \"7704841657576978173\",\"generated_bars\": 6207, \"generated_ticks\": 1465458, \"symbol\": \"EURUSD\", \"initial_deposit\": 10000.00, \"withdrawal\": 0.00, \"profit\": 495.17, \"gross_profit\": 3565.44, \"gross_loss\": 3070.27, \"max_profit\": 318.35, \"max_loss\": 105.45, \"con_profit_max\": 140.01, \"max_con_profit\": 318.35, \"con_loss_max\": 101.84, \"max_con_loss\": 134.33, \"balance_min\": 9972.83, \"max_drawdown_balance\": 744.65, \"drawdown_percent_balance\": 6.82, \"rel_drawdown_balance\": 744.65, \"rel_drawdown_percent_balance\": 6.82, \"equity_min\": 9958.01, \"max_drawdown_equity\": 888.67, \"drawdown_percent_equity\": 8.06, \"rel_drawdown_equity\": 888.67, \"rel_drawdown_percent_equity\": 8.06, \"expected_payoff\": 1.67, \"profit_factor\": 1.1613, \"recovery_factor\": 0.5572, \"sharpe_ratio\": 0.8160, \"margin_level\": 4813.1678, \"deals\": 592, \"trades\": 296, \"profit_trades\": 78, \"loss_trades\": 218, \"short_trades\": 139, \"long_trades\": 157, \"win_short_trades\": 37, \"win_long_trades\": 41, \"consecutive_profit_max_trades\": 5, \"max_consecutive_profit_trades\": 1, \"consecutive_loss_max_trades\": 24, \"max_consecutive_loss_trades\": 2, \"avg_consecutive_winners\": 1, \"avg_consecutive_losers\": 4\n}"
+    }
+  ]
+}

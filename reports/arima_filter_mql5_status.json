@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-09",
+  "expert": "HybridMACDArimaResearch.mq5",
+  "metaeditor_compile": {
+    "status": "passed",
+    "errors": 0,
+    "warnings": 0,
+    "method": "authenticated MetaEditor MCP compile_file, x64"
+  },
+  "strategy_tester": {
+    "status": "completed",
+    "report": "reports/arima_filter_mt5_results.json",
+    "completed_runs": [
+      {
+        "variant": "arima",
+        "year": "2023",
+        "run_id": "7705971868416971935",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6207,
+        "ticks": 21297131,
+        "history_quality": "99% real ticks"
+      },
+      {
+        "variant": "arima",
+        "year": "2024",
+        "run_id": "7705971910369138669",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6237,
+        "ticks": 20410426,
+        "history_quality": "100% real ticks"
+      },
+      {
+        "variant": "arima",
+        "year": "2025",
+        "run_id": "7705971932718260143",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6200,
+        "ticks": 20207761,
+        "history_quality": "100% real ticks"
+      },
+      {
+        "variant": "baseline",
+        "year": "2023",
+        "run_id": "7705971961490441059",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6207,
+        "ticks": 21297131,
+        "history_quality": "99% real ticks"
+      },
+      {
+        "variant": "baseline",
+        "year": "2024",
+        "run_id": "7705971987776359994",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6237,
+        "ticks": 20410426,
+        "history_quality": "100% real ticks"
+      },
+      {
+        "variant": "baseline",
+        "year": "2025",
+        "run_id": "7705972016968688494",
+        "status": "completed",
+        "model": "real ticks",
+        "execution_delay_ms": 100,
+        "bars": 6200,
+        "ticks": 20207761,
+        "history_quality": "100% real ticks"
+      }
+    ]
+  },
+  "python_mql5_forecast_parity": {
+    "status": "failed",
+    "tolerance": 1e-09,
+    "years": {
+      "2023": {
+        "python_forecasts": 5365,
+        "mql5_forecasts": 5847,
+        "matched_timestamps": 5365,
+        "context_mismatches": 1312,
+        "max_absolute_forecast_error": 0.000721841924566
+      },
+      "2024": {
+        "python_forecasts": 6106,
+        "mql5_forecasts": 6117,
+        "matched_timestamps": 6106,
+        "context_mismatches": 1322,
+        "max_absolute_forecast_error": 7.139807238552e-05
+      },
+      "2025": {
+        "python_forecasts": 6196,
+        "mql5_forecasts": 6200,
+        "matched_timestamps": 6196,
+        "context_mismatches": 4092,
+        "max_absolute_forecast_error": 9.77631095071e-05
+      }
+    },
+    "diagnosis": "MT5 and project source contain the same ARMA helper. A 1,040-bar H1 chart-history sample matched project closes exactly; an instrumented MQL5 fit sample matched Python first and last return values. Coefficients and forecasts still diverged; exact cause not established. Python and MQL5 strategy trade counts also differ."
+  },
+  "development_gate": {
+    "passed": false,
+    "criteria": "positive pooled net P/L after costs; pooled PF > 1; closed-trade DD <= 10% each year; positive result in at least two of three years",
+    "arima_positive_years": 1,
+    "arima_years_with_zero_or_negative_pnl": [
+      "2024 (zero trades)",
+      "2025"
+    ],
+    "failed_condition": "positive result in at least two years"
+  },
+  "holdout_2026_opened": false,
+  "temporary_debug_artifacts_removed": true
+}

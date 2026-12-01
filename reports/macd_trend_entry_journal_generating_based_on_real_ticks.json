@@ -1,0 +1,48 @@
+{
+  "records_count": 7,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:47.974",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:51.023",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:53.729",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:26.572",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:35.604",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:39.675",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    }
+  ]
+}

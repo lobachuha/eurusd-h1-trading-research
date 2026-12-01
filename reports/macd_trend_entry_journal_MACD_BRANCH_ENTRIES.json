@@ -1,0 +1,48 @@
+{
+  "records_count": 7,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:47.974",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=0 trend_signals=74 trend_orders=74 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:51.023",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=3 trend_signals=64 trend_orders=64 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:53.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=4 trend_signals=39 trend_orders=39 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:26.572",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=3 trend_signals=65 trend_orders=65 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=3 trend_signals=63 trend_orders=63 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:35.604",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=4 trend_signals=42 trend_orders=42 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:39.675",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=4 trend_signals=44 trend_orders=44 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    }
+  ]
+}

@@ -1,0 +1,1506 @@
+{
+  "records_count": 250,
+  "truncated": true,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:18.155",
+      "source": "Core 1",
+      "message": "connected"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:18.206",
+      "source": "Core 1",
+      "message": "authorized (agent build 6308)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:18.206",
+      "source": "Tester",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): testing of Experts\\HybridMACDResearch\\HybridMACDResearch.ex5 from 2023.01.01 00:00 to 2024.01.01 00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:18.252",
+      "source": "Core 1",
+      "message": "common synchronization completed"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:18.310",
+      "source": "Core 1",
+      "message": "EURUSD: ticks synchronized already [43 bytes]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "MetaTester 5 started on 127.0.0.1:3000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "cloud network mode is off"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "initialization finished"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "login (build 6308)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "9148 bytes of account info loaded"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "1478 bytes of tester parameters loaded"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "10436 bytes of input parameters loaded"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "47182 bytes of symbols list loaded (12175 symbols)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "expert file added: Experts\\HybridMACDResearch\\HybridMACDResearch.ex5. 44537 bytes loaded"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "12669 Mb available, 157 blocks set for ticks generating"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "initial deposit 10000.00 USD, leverage 1:100"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "successfully initialized"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "102 Kb of total initialization data received"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "VirtualApple @ 2.50GHz, 32767 MB"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: symbol to be synchronized"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: symbol synchronized, 3720 bytes of symbol info received"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: load 27 bytes of history data to synchronize in 0:00:00.005"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: history synchronized from 2022.01.03 to 2025.12.31"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: ticks synchronization started"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.002"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD: history ticks synchronized from 2023.01.02 to 2025.12.31"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1: history cache allocated for 12503 bars and contains 6228 bars from 2022.01.03 00:00 to 2022.12.30 23:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1: history begins from 2022.01.03 00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "testing with execution delay 100 milliseconds"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD,H1: testing of Experts\\HybridMACDResearch\\HybridMACDResearch.ex5 from 2023.01.01 00:00 to 2024.01.01 00:00 started with inputs:"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  EmaPeriod=200"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  AdxPeriod=14"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  TrendADXMin=25.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  RangeADXMax=20.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  MacdFast=12"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  MacdSlow=26"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  MacdSignal=9"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  BandsPeriod=20"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  BandsDeviation=2.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  RsiPeriod=14"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  RsiLow=30.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  RsiHigh=70.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  AtrPeriod=14"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  StopATR=1.5"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  TrendTargetR=2.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  RiskPercent=0.5"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  CommissionPerLot=7.0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  MagicNumber=2601102"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  ResearchModeInput=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "  ResearchVariantInput=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=0 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "EURUSD : real ticks begin from 2023.01.02 00:00:00"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:00:00   market buy 0.26 EURUSD sl: 1.06523 tp: 1.07072 (1.06705 / 1.06706)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:00:00   deal #2 buy 0.26 EURUSD at 1.06706 done (based on order #2)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:00:00   deal performed [#2 buy 0.26 EURUSD at 1.06706]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:00:00   order performed buy 0.26 at 1.06706 [#2 buy 0.26 EURUSD at 1.06706]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:00:00   CTrade::OrderSend: market buy 0.26 EURUSD sl: 1.06523 tp: 1.07072 [done at 1.06706]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:40:47   stop loss triggered #2 buy 0.26 EURUSD 1.06706 sl: 1.06523 tp: 1.07072 [#3 sell 0.26 EURUSD at 1.06523]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:40:47   deal #3 sell 0.26 EURUSD at 1.06522 done (based on order #3)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:40:47   deal performed [#3 sell 0.26 EURUSD at 1.06522]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.03 03:40:47   order performed sell 0.26 at 1.06522 [#3 sell 0.26 EURUSD at 1.06523]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:00:00   market sell 0.23 EURUSD sl: 1.05150 tp: 1.04540 (1.04946 / 1.04946)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:00:00   deal #4 sell 0.23 EURUSD at 1.04946 done (based on order #4)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:00:00   deal performed [#4 sell 0.23 EURUSD at 1.04946]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:00:00   order performed sell 0.23 at 1.04946 [#4 sell 0.23 EURUSD at 1.04946]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:00:00   CTrade::OrderSend: market sell 0.23 EURUSD sl: 1.05150 tp: 1.04540 [done at 1.04946]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:30:08   stop loss triggered #4 sell 0.23 EURUSD 1.04946 sl: 1.05150 tp: 1.04540 [#5 buy 0.23 EURUSD at 1.05150]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:30:08   deal #5 buy 0.23 EURUSD at 1.05239 done (based on order #5)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:30:08   deal performed [#5 buy 0.23 EURUSD at 1.05239]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.06 15:30:08   order performed buy 0.23 at 1.05239 [#5 buy 0.23 EURUSD at 1.05150]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.09 17:00:00   market buy 0.16 EURUSD sl: 1.06983 tp: 1.07881 (1.07282 / 1.07282)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.09 17:00:00   deal #6 buy 0.16 EURUSD at 1.07282 done (based on order #6)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.09 17:00:00   deal performed [#6 buy 0.16 EURUSD at 1.07282]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.09 17:00:00   order performed buy 0.16 at 1.07282 [#6 buy 0.16 EURUSD at 1.07282]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.09 17:00:00   CTrade::OrderSend: market buy 0.16 EURUSD sl: 1.06983 tp: 1.07881 [done at 1.07282]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 15:28:50   take profit triggered #6 buy 0.16 EURUSD 1.07282 sl: 1.06983 tp: 1.07881 [#7 sell 0.16 EURUSD at 1.07881]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 15:28:50   deal #7 sell 0.16 EURUSD at 1.07892 done (based on order #7)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 15:28:50   deal performed [#7 sell 0.16 EURUSD at 1.07892]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 15:28:50   order performed sell 0.16 at 1.07892 [#7 sell 0.16 EURUSD at 1.07881]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:00:00   market sell 0.13 EURUSD sl: 1.08041 (1.07677 / 1.07677)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:00:00   deal #8 sell 0.13 EURUSD at 1.07677 done (based on order #8)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:00:00   deal performed [#8 sell 0.13 EURUSD at 1.07677]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:00:00   order performed sell 0.13 at 1.07677 [#8 sell 0.13 EURUSD at 1.07677]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:00:00   CTrade::OrderSend: market sell 0.13 EURUSD sl: 1.08041 [done at 1.07677]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:36:29   stop loss triggered #8 sell 0.13 EURUSD 1.07677 sl: 1.08041 [#9 buy 0.13 EURUSD at 1.08041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:36:29   deal #9 buy 0.13 EURUSD at 1.08041 done (based on order #9)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:36:29   deal performed [#9 buy 0.13 EURUSD at 1.08041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.12 17:36:29   order performed buy 0.13 at 1.08041 [#9 buy 0.13 EURUSD at 1.08041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 10:00:00   market buy 0.2 EURUSD sl: 1.08023 tp: 1.08729 (1.08258 / 1.08258)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 10:00:00   deal #10 buy 0.2 EURUSD at 1.08258 done (based on order #10)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 10:00:00   deal performed [#10 buy 0.2 EURUSD at 1.08258]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 10:00:00   order performed buy 0.2 at 1.08258 [#10 buy 0.2 EURUSD at 1.08258]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 10:00:00   CTrade::OrderSend: market buy 0.20 EURUSD sl: 1.08023 tp: 1.08729 [done at 1.08258]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 16:15:06   take profit triggered #10 buy 0.2 EURUSD 1.08258 sl: 1.08023 tp: 1.08729 [#11 sell 0.2 EURUSD at 1.08729]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 16:15:06   deal #11 sell 0.2 EURUSD at 1.08733 done (based on order #11)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 16:15:06   deal performed [#11 sell 0.2 EURUSD at 1.08733]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.18 16:15:06   order performed sell 0.2 at 1.08733 [#11 sell 0.2 EURUSD at 1.08729]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.19 21:00:00   market buy 0.15 EURUSD sl: 1.07960 tp: 1.08935 (1.08285 / 1.08285)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.19 21:00:00   deal #12 buy 0.15 EURUSD at 1.08285 done (based on order #12)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.19 21:00:00   deal performed [#12 buy 0.15 EURUSD at 1.08285]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.19 21:00:00   order performed buy 0.15 at 1.08285 [#12 buy 0.15 EURUSD at 1.08285]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.19 21:00:00   CTrade::OrderSend: market buy 0.15 EURUSD sl: 1.07960 tp: 1.08935 [done at 1.08285]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.23 03:15:14   take profit triggered #12 buy 0.15 EURUSD 1.08285 sl: 1.07960 tp: 1.08935 [#13 sell 0.15 EURUSD at 1.08935]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.23 03:15:14   deal #13 sell 0.15 EURUSD at 1.08936 done (based on order #13)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.23 03:15:14   deal performed [#13 sell 0.15 EURUSD at 1.08936]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.23 03:15:14   order performed sell 0.15 at 1.08936 [#13 sell 0.15 EURUSD at 1.08935]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 04:00:01   market buy 0.24 EURUSD sl: 1.08610 tp: 1.09219 (1.08807 / 1.08813)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 04:00:01   deal #14 buy 0.24 EURUSD at 1.08813 done (based on order #14)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 04:00:01   deal performed [#14 buy 0.24 EURUSD at 1.08813]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 04:00:01   order performed buy 0.24 at 1.08813 [#14 buy 0.24 EURUSD at 1.08813]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 04:00:01   CTrade::OrderSend: market buy 0.24 EURUSD sl: 1.08610 tp: 1.09219 [done at 1.08813]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 11:45:00   stop loss triggered #14 buy 0.24 EURUSD 1.08813 sl: 1.08610 tp: 1.09219 [#15 sell 0.24 EURUSD at 1.08610]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 11:45:00   deal #15 sell 0.24 EURUSD at 1.08607 done (based on order #15)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 11:45:00   deal performed [#15 sell 0.24 EURUSD at 1.08607]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.01.24 11:45:00   order performed sell 0.24 at 1.08607 [#15 sell 0.24 EURUSD at 1.08610]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.03 17:00:00   market sell 0.14 EURUSD sl: 1.08961 tp: 1.07931 (1.08618 / 1.08618)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.03 17:00:00   deal #16 sell 0.14 EURUSD at 1.08618 done (based on order #16)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.03 17:00:00   deal performed [#16 sell 0.14 EURUSD at 1.08618]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.03 17:00:00   order performed sell 0.14 at 1.08618 [#16 sell 0.14 EURUSD at 1.08618]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.03 17:00:00   CTrade::OrderSend: market sell 0.14 EURUSD sl: 1.08961 tp: 1.07931 [done at 1.08618]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 00:02:43   take profit triggered #16 sell 0.14 EURUSD 1.08618 sl: 1.08961 tp: 1.07931 [#17 buy 0.14 EURUSD at 1.07931]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 00:02:43   deal #17 buy 0.14 EURUSD at 1.07869 done (based on order #17)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 00:02:43   deal performed [#17 buy 0.14 EURUSD at 1.07869]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 00:02:43   order performed buy 0.14 at 1.07869 [#17 buy 0.14 EURUSD at 1.07931]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 18:00:00   market sell 0.19 EURUSD sl: 1.07555 tp: 1.06798 (1.07304 / 1.07304)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 18:00:00   deal #18 sell 0.19 EURUSD at 1.07304 done (based on order #18)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 18:00:00   deal performed [#18 sell 0.19 EURUSD at 1.07304]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 18:00:00   order performed sell 0.19 at 1.07304 [#18 sell 0.19 EURUSD at 1.07304]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.06 18:00:00   CTrade::OrderSend: market sell 0.19 EURUSD sl: 1.07555 tp: 1.06798 [done at 1.07304]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.07 16:48:54   take profit triggered #18 sell 0.19 EURUSD 1.07304 sl: 1.07555 tp: 1.06798 [#19 buy 0.19 EURUSD at 1.06798]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.07 16:48:54   deal #19 buy 0.19 EURUSD at 1.06798 done (based on order #19)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.07 16:48:54   deal performed [#19 buy 0.19 EURUSD at 1.06798]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.07 16:48:54   order performed buy 0.19 at 1.06798 [#19 buy 0.19 EURUSD at 1.06798]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.09 20:00:00   market sell 0.18 EURUSD sl: 1.07754 tp: 1.06952 (1.07487 / 1.07487)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.09 20:00:00   deal #20 sell 0.18 EURUSD at 1.07487 done (based on order #20)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.09 20:00:00   deal performed [#20 sell 0.18 EURUSD at 1.07487]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.09 20:00:00   order performed sell 0.18 at 1.07487 [#20 sell 0.18 EURUSD at 1.07487]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.09 20:00:00   CTrade::OrderSend: market sell 0.18 EURUSD sl: 1.07754 tp: 1.06952 [done at 1.07487]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.10 12:10:05   take profit triggered #20 sell 0.18 EURUSD 1.07487 sl: 1.07754 tp: 1.06952 [#21 buy 0.18 EURUSD at 1.06952]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.10 12:10:05   deal #21 buy 0.18 EURUSD at 1.06952 done (based on order #21)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.10 12:10:05   deal performed [#21 buy 0.18 EURUSD at 1.06952]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.10 12:10:05   order performed buy 0.18 at 1.06952 [#21 buy 0.18 EURUSD at 1.06952]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 12:00:00   market sell 0.36 EURUSD sl: 1.06041 tp: 1.05638 (1.05907 / 1.05914)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 12:00:00   deal #22 sell 0.36 EURUSD at 1.05907 done (based on order #22)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 12:00:00   deal performed [#22 sell 0.36 EURUSD at 1.05907]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 12:00:00   order performed sell 0.36 at 1.05907 [#22 sell 0.36 EURUSD at 1.05907]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 12:00:00   CTrade::OrderSend: market sell 0.36 EURUSD sl: 1.06041 tp: 1.05638 [done at 1.05907]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 13:56:00   stop loss triggered #22 sell 0.36 EURUSD 1.05907 sl: 1.06041 tp: 1.05638 [#23 buy 0.36 EURUSD at 1.06041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 13:56:00   deal #23 buy 0.36 EURUSD at 1.06041 done (based on order #23)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 13:56:00   deal performed [#23 buy 0.36 EURUSD at 1.06041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.23 13:56:00   order performed buy 0.36 at 1.06041 [#23 buy 0.36 EURUSD at 1.06041]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 12:00:00   market sell 0.33 EURUSD sl: 1.06004 tp: 1.05562 (1.05857 / 1.05857)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 12:00:00   deal #24 sell 0.33 EURUSD at 1.05857 done (based on order #24)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 12:00:00   deal performed [#24 sell 0.33 EURUSD at 1.05857]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 12:00:00   order performed sell 0.33 at 1.05857 [#24 sell 0.33 EURUSD at 1.05857]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 12:00:00   CTrade::OrderSend: market sell 0.33 EURUSD sl: 1.06004 tp: 1.05562 [done at 1.05857]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 15:30:27   take profit triggered #24 sell 0.33 EURUSD 1.05857 sl: 1.06004 tp: 1.05562 [#25 buy 0.33 EURUSD at 1.05562]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 15:30:27   deal #25 buy 0.33 EURUSD at 1.05562 done (based on order #25)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 15:30:27   deal performed [#25 buy 0.33 EURUSD at 1.05562]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.02.24 15:30:27   order performed buy 0.33 at 1.05562 [#25 buy 0.33 EURUSD at 1.05562]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:00:00   market sell 0.29 EURUSD sl: 1.06007 tp: 1.05505 (1.05840 / 1.05845)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:00:00   deal #26 sell 0.29 EURUSD at 1.05840 done (based on order #26)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:00:00   deal performed [#26 sell 0.29 EURUSD at 1.05840]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:00:00   order performed sell 0.29 at 1.05840 [#26 sell 0.29 EURUSD at 1.05840]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:00:00   CTrade::OrderSend: market sell 0.29 EURUSD sl: 1.06007 tp: 1.05505 [done at 1.05840]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:41:40   stop loss triggered #26 sell 0.29 EURUSD 1.05840 sl: 1.06007 tp: 1.05505 [#27 buy 0.29 EURUSD at 1.06007]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:41:40   deal #27 buy 0.29 EURUSD at 1.06018 done (based on order #27)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:41:40   deal performed [#27 buy 0.29 EURUSD at 1.06018]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.10 09:41:40   order performed buy 0.29 at 1.06018 [#27 buy 0.29 EURUSD at 1.06007]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.13 19:00:00   market buy 0.13 EURUSD sl: 1.07028 tp: 1.08135 (1.07397 / 1.07397)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.13 19:00:00   deal #28 buy 0.13 EURUSD at 1.07397 done (based on order #28)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.13 19:00:00   deal performed [#28 buy 0.13 EURUSD at 1.07397]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.13 19:00:00   order performed buy 0.13 at 1.07397 [#28 buy 0.13 EURUSD at 1.07397]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.13 19:00:00   CTrade::OrderSend: market buy 0.13 EURUSD sl: 1.07028 tp: 1.08135 [done at 1.07397]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 04:40:09   stop loss triggered #28 buy 0.13 EURUSD 1.07397 sl: 1.07028 tp: 1.08135 [#29 sell 0.13 EURUSD at 1.07028]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 04:40:09   deal #29 sell 0.13 EURUSD at 1.07026 done (based on order #29)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 04:40:09   deal performed [#29 sell 0.13 EURUSD at 1.07026]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 04:40:09   order performed sell 0.13 at 1.07026 [#29 sell 0.13 EURUSD at 1.07028]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:00:00   market buy 0.18 EURUSD sl: 1.07082 tp: 1.07907 (1.07355 / 1.07355)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:00:00   deal #30 buy 0.18 EURUSD at 1.07355 done (based on order #30)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:00:00   deal performed [#30 buy 0.18 EURUSD at 1.07355]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:00:00   order performed buy 0.18 at 1.07355 [#30 buy 0.18 EURUSD at 1.07355]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:00:00   CTrade::OrderSend: market buy 0.18 EURUSD sl: 1.07082 tp: 1.07907 [done at 1.07355]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:38:56   stop loss triggered #30 buy 0.18 EURUSD 1.07355 sl: 1.07082 tp: 1.07907 [#31 sell 0.18 EURUSD at 1.07082]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:38:56   deal #31 sell 0.18 EURUSD at 1.07082 done (based on order #31)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:38:56   deal performed [#31 sell 0.18 EURUSD at 1.07082]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.14 15:38:56   order performed sell 0.18 at 1.07082 [#31 sell 0.18 EURUSD at 1.07082]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 14:00:00   market sell 0.23 EURUSD sl: 1.06509 tp: 1.05872 (1.06298 / 1.06298)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 14:00:00   deal #32 sell 0.23 EURUSD at 1.06298 done (based on order #32)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 14:00:00   deal performed [#32 sell 0.23 EURUSD at 1.06298]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 14:00:00   order performed sell 0.23 at 1.06298 [#32 sell 0.23 EURUSD at 1.06298]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 14:00:00   CTrade::OrderSend: market sell 0.23 EURUSD sl: 1.06509 tp: 1.05872 [done at 1.06298]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 18:11:30   stop loss triggered #32 sell 0.23 EURUSD 1.06298 sl: 1.06509 tp: 1.05872 [#33 buy 0.23 EURUSD at 1.06509]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 18:11:30   deal #33 buy 0.23 EURUSD at 1.06514 done (based on order #33)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 18:11:30   deal performed [#33 buy 0.23 EURUSD at 1.06514]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 18:11:30   order performed buy 0.23 at 1.06514 [#33 buy 0.23 EURUSD at 1.06509]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 20:00:00   market buy 0.18 EURUSD sl: 1.06458 tp: 1.07271 (1.06729 / 1.06729)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 20:00:00   deal #34 buy 0.18 EURUSD at 1.06729 done (based on order #34)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 20:00:00   deal performed [#34 buy 0.18 EURUSD at 1.06729]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 20:00:00   order performed buy 0.18 at 1.06729 [#34 buy 0.18 EURUSD at 1.06729]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.17 20:00:00   CTrade::OrderSend: market buy 0.18 EURUSD sl: 1.06458 tp: 1.07271 [done at 1.06729]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.20 09:04:17   stop loss triggered #34 buy 0.18 EURUSD 1.06729 sl: 1.06458 tp: 1.07271 [#35 sell 0.18 EURUSD at 1.06458]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.20 09:04:17   deal #35 sell 0.18 EURUSD at 1.06458 done (based on order #35)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.20 09:04:17   deal performed [#35 sell 0.18 EURUSD at 1.06458]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.20 09:04:17   order performed sell 0.18 at 1.06458 [#35 sell 0.18 EURUSD at 1.06458]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.21 13:00:00   market buy 0.27 EURUSD sl: 1.07458 tp: 1.07995 (1.07632 / 1.07637)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.21 13:00:00   deal #36 buy 0.27 EURUSD at 1.07637 done (based on order #36)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.21 13:00:00   deal performed [#36 buy 0.27 EURUSD at 1.07637]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.21 13:00:00   order performed buy 0.27 at 1.07637 [#36 buy 0.27 EURUSD at 1.07637]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.21 13:00:00   CTrade::OrderSend: market buy 0.27 EURUSD sl: 1.07458 tp: 1.07995 [done at 1.07637]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.22 14:09:26   take profit triggered #36 buy 0.27 EURUSD 1.07637 sl: 1.07458 tp: 1.07995 [#37 sell 0.27 EURUSD at 1.07995]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.22 14:09:26   deal #37 sell 0.27 EURUSD at 1.07996 done (based on order #37)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.22 14:09:26   deal performed [#37 sell 0.27 EURUSD at 1.07996]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.22 14:09:26   order performed sell 0.27 at 1.07996 [#37 sell 0.27 EURUSD at 1.07995]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.28 14:00:00   market buy 0.31 EURUSD sl: 1.08068 tp: 1.08542 (1.08227 / 1.08227)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.28 14:00:00   deal #38 buy 0.31 EURUSD at 1.08227 done (based on order #38)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.28 14:00:00   deal performed [#38 buy 0.31 EURUSD at 1.08227]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.28 14:00:00   order performed buy 0.31 at 1.08227 [#38 buy 0.31 EURUSD at 1.08227]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.28 14:00:00   CTrade::OrderSend: market buy 0.31 EURUSD sl: 1.08068 tp: 1.08542 [done at 1.08227]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.29 12:33:11   take profit triggered #38 buy 0.31 EURUSD 1.08227 sl: 1.08068 tp: 1.08542 [#39 sell 0.31 EURUSD at 1.08542]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.29 12:33:11   deal #39 sell 0.31 EURUSD at 1.08544 done (based on order #39)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.29 12:33:11   deal performed [#39 sell 0.31 EURUSD at 1.08544]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.03.29 12:33:11   order performed sell 0.31 at 1.08544 [#39 sell 0.31 EURUSD at 1.08542]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 11:00:00   market buy 0.21 EURUSD sl: 1.08152 tp: 1.08867 (1.08390 / 1.08390)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 11:00:00   deal #40 buy 0.21 EURUSD at 1.08390 done (based on order #40)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 11:00:00   deal performed [#40 buy 0.21 EURUSD at 1.08390]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 11:00:00   order performed buy 0.21 at 1.08390 [#40 buy 0.21 EURUSD at 1.08390]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 11:00:00   CTrade::OrderSend: market buy 0.21 EURUSD sl: 1.08152 tp: 1.08867 [done at 1.08390]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 16:46:07   take profit triggered #40 buy 0.21 EURUSD 1.08390 sl: 1.08152 tp: 1.08867 [#41 sell 0.21 EURUSD at 1.08867]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 16:46:07   deal #41 sell 0.21 EURUSD at 1.08868 done (based on order #41)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 16:46:07   deal performed [#41 sell 0.21 EURUSD at 1.08868]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.03 16:46:07   order performed sell 0.21 at 1.08868 [#41 sell 0.21 EURUSD at 1.08867]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 12:00:00   market buy 0.28 EURUSD sl: 1.08995 tp: 1.09526 (1.09172 / 1.09172)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 12:00:00   deal #42 buy 0.28 EURUSD at 1.09172 done (based on order #42)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 12:00:00   deal performed [#42 buy 0.28 EURUSD at 1.09172]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 12:00:00   order performed buy 0.28 at 1.09172 [#42 buy 0.28 EURUSD at 1.09172]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 12:00:00   CTrade::OrderSend: market buy 0.28 EURUSD sl: 1.08995 tp: 1.09526 [done at 1.09172]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 14:59:29   stop loss triggered #42 buy 0.28 EURUSD 1.09172 sl: 1.08995 tp: 1.09526 [#43 sell 0.28 EURUSD at 1.08995]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 14:59:29   deal #43 sell 0.28 EURUSD at 1.08995 done (based on order #43)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 14:59:29   deal performed [#43 sell 0.28 EURUSD at 1.08995]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.04 14:59:29   order performed sell 0.28 at 1.08995 [#43 sell 0.28 EURUSD at 1.08995]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 11:00:00   market buy 0.37 EURUSD sl: 1.09037 tp: 1.09430 (1.09168 / 1.09168)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 11:00:00   deal #44 buy 0.37 EURUSD at 1.09168 done (based on order #44)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 11:00:00   deal performed [#44 buy 0.37 EURUSD at 1.09168]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 11:00:00   order performed buy 0.37 at 1.09168 [#44 buy 0.37 EURUSD at 1.09168]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 11:00:00   CTrade::OrderSend: market buy 0.37 EURUSD sl: 1.09037 tp: 1.09430 [done at 1.09168]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 14:12:59   stop loss triggered #44 buy 0.37 EURUSD 1.09168 sl: 1.09037 tp: 1.09430 [#45 sell 0.37 EURUSD at 1.09037]"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 14:12:59   deal #45 sell 0.37 EURUSD at 1.09037 done (based on order #45)"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.04.10 14:12:59   deal performed [#45 sell 0.37 EURUSD at 1.09037]"
+    }
+  ]
+}

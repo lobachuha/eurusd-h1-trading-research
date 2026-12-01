@@ -1,0 +1,24 @@
+; created on 2026.11.08 23:39:16 as a version of 'HybridMACDResearch\HybridMACDResearch.ex5' set
+; this file contains input parameters for HybridMACDResearch\HybridMACDResearch.ex5
+; to use it in the strategy tester, click Load Version in the context menu of the Inputs tab
+;
+EmaPeriod=200||200||1||2000||N
+AdxPeriod=14||14||1||140||N
+TrendADXMin=25.0||25.0||2.500000||250.000000||N
+RangeADXMax=20.0||20.0||2.000000||200.000000||N
+MacdFast=12||12||1||120||N
+MacdSlow=26||26||1||260||N
+MacdSignal=9||9||1||90||N
+BandsPeriod=20||20||1||200||N
+BandsDeviation=2.0||2.0||0.200000||20.000000||N
+RsiPeriod=14||14||1||140||N
+RsiLow=30.0||30.0||3.000000||300.000000||N
+RsiHigh=70.0||70.0||7.000000||700.000000||N
+AtrPeriod=14||14||1||140||N
+StopATR=1.5||1.5||0.150000||15.000000||N
+TrendTargetR=2.0||2.0||0.200000||20.000000||N
+RiskPercent=0.5||0.5||0.050000||5.000000||N
+CommissionPerLot=7.0||7.0||0.700000||70.000000||N
+MagicNumber=2601102||2601102||1||26011020||N
+ResearchModeInput=0||0||0||2||N
+ResearchVariantInput=4||0||0||4||N

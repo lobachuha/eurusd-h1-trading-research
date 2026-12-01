@@ -1,0 +1,90 @@
+{
+  "records_count": 14,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:47.974",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=74 wins=32 losses=42 realized_profit=952.88 profit_factor=1.4278 closed_pnl_dd_usd=471.36 closed_pnl_dd_pct=4.3164"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:47.974",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:51.023",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=64 wins=27 losses=37 realized_profit=773.09 profit_factor=1.4152 closed_pnl_dd_usd=480.30 closed_pnl_dd_pct=4.4816"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:51.023",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:53.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=trend completed=39 wins=17 losses=22 realized_profit=518.57 profit_factor=1.4705 closed_pnl_dd_usd=248.84 closed_pnl_dd_pct=2.3658"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:40:53.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH name=range completed=1 wins=0 losses=1 realized_profit=-47.32 profit_factor=0.0000 closed_pnl_dd_usd=47.32 closed_pnl_dd_pct=0.4732"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:26.572",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=65 wins=22 losses=43 realized_profit=-45.47 profit_factor=0.9785 closed_pnl_dd_usd=413.93 closed_pnl_dd_pct=4.0434"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:26.572",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=63 wins=17 losses=46 realized_profit=-720.41 profit_factor=0.6741 closed_pnl_dd_usd=974.25 closed_pnl_dd_pct=9.7425"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:35.604",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=42 wins=13 losses=29 realized_profit=-153.18 profit_factor=0.8866 closed_pnl_dd_usd=605.32 closed_pnl_dd_pct=5.9953"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:35.604",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:39.675",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=44 wins=12 losses=32 realized_profit=-369.51 profit_factor=0.7576 closed_pnl_dd_usd=613.01 closed_pnl_dd_pct=6.0090"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:41:39.675",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+    }
+  ]
+}

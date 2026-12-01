@@ -1,0 +1,132 @@
+{
+  "iteration": "trend_entry_research",
+  "name": "trend_h4_confirm",
+  "year": 2025,
+  "expected_mode": 0,
+  "expected_variant": 3,
+  "set": "HybridMACD_TrendH4.set",
+  "run_id": "7705934490458896386",
+  "tester_window": {
+    "from_local": "2026-11-08T23:41:27",
+    "to_local": "2026-11-08T23:41:31"
+  },
+  "started": {
+    "ok": true,
+    "run_id": "7705934490458896386",
+    "status": "stopped",
+    "timed_out": false
+  },
+  "configuration": {
+    "run_id": "7705934490458896386",
+    "mql5_program_name": "HybridMACDResearch",
+    "mql5_program_path": "Experts\\HybridMACDResearch\\HybridMACDResearch.ex5",
+    "symbol": "EURUSD",
+    "period": "H1",
+    "tester_mode": "backtest",
+    "visual_mode": false,
+    "model": "real ticks",
+    "deposit": 10000.0,
+    "deposit_currency": "USD",
+    "leverage": "1:100",
+    "profit_in_pips": false,
+    "execution_delay": 100,
+    "date_from": "2025-01-01",
+    "date_to": "2026-01-01"
+  },
+  "report": {
+    "run_id": "7705934490458896386",
+    "generated_bars": 6200,
+    "generated_ticks": 20207761,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": -722.53,
+    "gross_profit": 1489.61,
+    "gross_loss": 2212.14,
+    "max_profit": 91.6,
+    "max_loss": 103.95,
+    "con_profit_max": 259.69,
+    "max_con_profit": 259.69,
+    "con_loss_max": 899.74,
+    "max_con_loss": 899.74,
+    "balance_min": 9024.53,
+    "max_drawdown_balance": 975.47,
+    "drawdown_percent_balance": 9.75,
+    "rel_drawdown_balance": 975.47,
+    "rel_drawdown_percent_balance": 9.75,
+    "equity_min": 8997.75,
+    "max_drawdown_equity": 1020.95,
+    "drawdown_percent_equity": 10.19,
+    "rel_drawdown_equity": 1020.95,
+    "rel_drawdown_percent_equity": 10.19,
+    "expected_payoff": -11.47,
+    "profit_factor": 0.6734,
+    "recovery_factor": -0.7077,
+    "sharpe_ratio": -5.0,
+    "margin_level": 2240.8442,
+    "deals": 126,
+    "trades": 63,
+    "profit_trades": 17,
+    "loss_trades": 46,
+    "short_trades": 21,
+    "long_trades": 42,
+    "win_short_trades": 5,
+    "win_long_trades": 12,
+    "consecutive_profit_max_trades": 3,
+    "max_consecutive_profit_trades": 3,
+    "consecutive_loss_max_trades": 17,
+    "max_consecutive_loss_trades": 17,
+    "avg_consecutive_winners": 1,
+    "avg_consecutive_losers": 4
+  },
+  "validation": {
+    "valid": true,
+    "checks": {
+      "report_run_id": true,
+      "config_run_id": true,
+      "status_stopped": true,
+      "successful_init_expected_variant": true,
+      "entry_marker_expected_variant": true,
+      "config_fixed": true,
+      "journal_complete": true,
+      "input_snapshot_exists": true,
+      "config_snapshot_exists": true
+    }
+  },
+  "input_snapshot": "macd_trend_entry_inputs/HybridMACD_TrendH4.set",
+  "tester_config_snapshot": "macd_trend_entry_tester_configs/HybridMACD_2025.ini",
+  "journals": {
+    "init": {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=3 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    "summary": {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=63 orders=63 rejected=0 range_exits=0"
+    },
+    "branch_entries": {
+      "code": 0,
+      "time": "2026.11.08 23:41:31.140",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=3 trend_signals=63 trend_orders=63 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    "branch_stats": [
+      {
+        "code": 0,
+        "time": "2026.11.08 23:41:31.140",
+        "source": "Core 1",
+        "message": "2025.12.31 23:59:00   MACD_BRANCH name=trend completed=63 wins=17 losses=46 realized_profit=-720.41 profit_factor=0.6741 closed_pnl_dd_usd=974.25 closed_pnl_dd_pct=9.7425"
+      },
+      {
+        "code": 0,
+        "time": "2026.11.08 23:41:31.140",
+        "source": "Core 1",
+        "message": "2025.12.31 23:59:00   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "cycle": "cycle2_trend_momentum",
+  "year": 2024,
+  "expected_mode": 0,
+  "expected_variant": 1,
+  "set": "HybridMACD_C2_TrendMomentum.set",
+  "run_id": "7705925026446011672",
+  "tester_window": {
+    "from_local": "2026-11-08T23:04:43",
+    "to_local": "2026-11-08T23:04:48"
+  },
+  "started": {
+    "ok": true,
+    "run_id": "7705925026446011672",
+    "status": "stopped",
+    "timed_out": false
+  },
+  "configuration": {
+    "run_id": "7705925026446011672",
+    "mql5_program_name": "HybridMACDResearch",
+    "mql5_program_path": "Experts\\HybridMACDResearch\\HybridMACDResearch.ex5",
+    "symbol": "EURUSD",
+    "period": "H1",
+    "tester_mode": "backtest",
+    "visual_mode": false,
+    "model": "real ticks",
+    "deposit": 10000.0,
+    "deposit_currency": "USD",
+    "leverage": "1:100",
+    "profit_in_pips": false,
+    "execution_delay": 100,
+    "date_from": "2024-01-01",
+    "date_to": "2025-01-01"
+  },
+  "report": {
+    "run_id": "7705925026446011672",
+    "generated_bars": 6237,
+    "generated_ticks": 20410426,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": -954.09,
+    "gross_profit": 7474.38,
+    "gross_loss": 8428.47,
+    "max_profit": 110.04,
+    "max_loss": 94.25,
+    "con_profit_max": 276.4,
+    "max_con_profit": 276.4,
+    "con_loss_max": 493.94,
+    "max_con_loss": 493.94,
+    "balance_min": 8688.0,
+    "max_drawdown_balance": 1407.4,
+    "drawdown_percent_balance": 13.94,
+    "rel_drawdown_balance": 1407.4,
+    "rel_drawdown_percent_balance": 13.94,
+    "equity_min": 8661.64,
+    "max_drawdown_equity": 1459.86,
+    "drawdown_percent_equity": 14.42,
+    "rel_drawdown_equity": 1459.86,
+    "rel_drawdown_percent_equity": 14.42,
+    "expected_payoff": -3.49,
+    "profit_factor": 0.8868,
+    "recovery_factor": -0.6535,
+    "sharpe_ratio": -1.3901,
+    "margin_level": 1671.235,
+    "deals": 546,
+    "trades": 273,
+    "profit_trades": 86,
+    "loss_trades": 187,
+    "short_trades": 150,
+    "long_trades": 123,
+    "win_short_trades": 50,
+    "win_long_trades": 36,
+    "consecutive_profit_max_trades": 3,
+    "max_consecutive_profit_trades": 3,
+    "consecutive_loss_max_trades": 12,
+    "max_consecutive_loss_trades": 12,
+    "avg_consecutive_winners": 1,
+    "avg_consecutive_losers": 3
+  },
+  "journals": {
+    "init": {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.01.01 00:00:00   MACD_STUDY_INIT mode=0 variant=1 symbol=EURUSD timeframe=PERIOD_H1"
+    },
+    "summary": {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=273 orders=273 rejected=0 range_exits=0"
+    },
+    "branch_entries": {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=1 trend_signals=273 trend_orders=273 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    "branch_stats": [
+      {
+        "code": 0,
+        "time": "2026.11.08 23:04:48.238",
+        "source": "Core 1",
+        "message": "2024.12.31 23:59:58   MACD_BRANCH name=trend completed=273 wins=86 losses=187 realized_profit=-921.70 profit_factor=0.8904 closed_pnl_dd_usd=1389.52 closed_pnl_dd_pct=13.7636"
+      },
+      {
+        "code": 0,
+        "time": "2026.11.08 23:04:48.238",
+        "source": "Core 1",
+        "message": "2024.12.31 23:59:58   MACD_BRANCH name=range completed=0 wins=0 losses=0 realized_profit=0.00 profit_factor=0 closed_pnl_dd_usd=0.00 closed_pnl_dd_pct=0.0000"
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "checks": {
+      "report_id_matches": true,
+      "configuration_id_matches": true,
+      "init_mode_variant": true,
+      "init_symbol_timeframe": true,
+      "entry_mode_variant": true,
+      "configuration_matches": true,
+      "successful_status": true,
+      "branch_records_present": true,
+      "signals_match_branch_entries": true,
+      "orders_match_report_trades": true,
+      "completed_match_report_trades": true
+    },
+    "checked_at": "2026-11-08"
+  },
+  "branch_statistics": {
+    "trend": {
+      "completed": 273,
+      "wins": 86,
+      "losses": 187,
+      "pnl": -921.7,
+      "pf": "0.8904",
+      "dd_usd": 1389.52,
+      "dd_pct": 13.7636
+    },
+    "range": {
+      "completed": 0,
+      "wins": 0,
+      "losses": 0,
+      "pnl": 0.0,
+      "pf": "0",
+      "dd_usd": 0.0,
+      "dd_pct": 0.0
+    }
+  },
+  "input_snapshot": "macd_research_inputs/HybridMACD_C2_TrendMomentum.set",
+  "tester_config_snapshot": "macd_research_tester_configs/HybridMACD_2024.ini"
+}

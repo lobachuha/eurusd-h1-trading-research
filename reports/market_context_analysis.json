@@ -1,0 +1,3098 @@
+[
+  {
+    "year": 2023,
+    "count": 124,
+    "net_usd": 450.86,
+    "median_holding_hours": 10.0,
+    "mean_holding_hours": 13.56,
+    "held_over_24h": 14,
+    "direction_groups": {
+      "against_prior_move": {
+        "count": 123,
+        "net_usd": 498.18,
+        "mean_usd": 4.05,
+        "wins": 70
+      },
+      "with_prior_move": {
+        "count": 1,
+        "net_usd": -47.32,
+        "mean_usd": -47.32,
+        "wins": 0
+      }
+    },
+    "observations": [
+      {
+        "opened": "2023.01.03 15:00:00",
+        "side": "buy",
+        "net": 40.34,
+        "prior_24_closed_bar_move_pips": -146.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-03T14:00:00"
+      },
+      {
+        "opened": "2023.01.05 20:00:00",
+        "side": "buy",
+        "net": -48.82,
+        "prior_24_closed_bar_move_pips": -77.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-05T19:00:00"
+      },
+      {
+        "opened": "2023.01.06 16:00:00",
+        "side": "buy",
+        "net": -49.02,
+        "prior_24_closed_bar_move_pips": -9.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-06T15:00:00"
+      },
+      {
+        "opened": "2023.01.06 23:00:00",
+        "side": "sell",
+        "net": -49.8,
+        "prior_24_closed_bar_move_pips": 126.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-06T22:00:00"
+      },
+      {
+        "opened": "2023.01.09 20:00:00",
+        "side": "sell",
+        "net": 27.6,
+        "prior_24_closed_bar_move_pips": 112.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-09T19:00:00"
+      },
+      {
+        "opened": "2023.01.12 17:00:00",
+        "side": "sell",
+        "net": -47.32,
+        "prior_24_closed_bar_move_pips": -2.2,
+        "group": "with_prior_move",
+        "last_closed_bar": "2023-01-12T16:00:00"
+      },
+      {
+        "opened": "2023.01.23 05:00:00",
+        "side": "sell",
+        "net": -48.6,
+        "prior_24_closed_bar_move_pips": 56.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-23T04:00:00"
+      },
+      {
+        "opened": "2023.01.31 12:00:00",
+        "side": "buy",
+        "net": 50.4,
+        "prior_24_closed_bar_move_pips": -72.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-01-31T11:00:00"
+      },
+      {
+        "opened": "2023.02.01 19:00:00",
+        "side": "sell",
+        "net": -48.53,
+        "prior_24_closed_bar_move_pips": 59.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-01T18:00:00"
+      },
+      {
+        "opened": "2023.02.02 01:00:00",
+        "side": "sell",
+        "net": -47.25,
+        "prior_24_closed_bar_move_pips": 125.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-02T00:00:00"
+      },
+      {
+        "opened": "2023.02.02 03:00:00",
+        "side": "sell",
+        "net": 46.8,
+        "prior_24_closed_bar_move_pips": 156.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-02T02:00:00"
+      },
+      {
+        "opened": "2023.02.03 17:00:00",
+        "side": "buy",
+        "net": -48.3,
+        "prior_24_closed_bar_move_pips": -41.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-03T16:00:00"
+      },
+      {
+        "opened": "2023.02.03 22:00:00",
+        "side": "buy",
+        "net": -46.47,
+        "prior_24_closed_bar_move_pips": -103.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-03T21:00:00"
+      },
+      {
+        "opened": "2023.02.06 21:00:00",
+        "side": "buy",
+        "net": 25.25,
+        "prior_24_closed_bar_move_pips": -85.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-06T20:00:00"
+      },
+      {
+        "opened": "2023.02.07 13:00:00",
+        "side": "buy",
+        "net": -47.52,
+        "prior_24_closed_bar_move_pips": -52.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-07T12:00:00"
+      },
+      {
+        "opened": "2023.02.07 18:00:00",
+        "side": "buy",
+        "net": 128.25,
+        "prior_24_closed_bar_move_pips": -37.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-07T17:00:00"
+      },
+      {
+        "opened": "2023.02.09 14:00:00",
+        "side": "sell",
+        "net": -48.75,
+        "prior_24_closed_bar_move_pips": 28.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-09T13:00:00"
+      },
+      {
+        "opened": "2023.02.09 17:00:00",
+        "side": "sell",
+        "net": 82.11,
+        "prior_24_closed_bar_move_pips": 55.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-09T16:00:00"
+      },
+      {
+        "opened": "2023.02.14 13:00:00",
+        "side": "sell",
+        "net": -49.59,
+        "prior_24_closed_bar_move_pips": 75.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-14T12:00:00"
+      },
+      {
+        "opened": "2023.02.15 18:00:00",
+        "side": "buy",
+        "net": 54.32,
+        "prior_24_closed_bar_move_pips": -39.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-15T17:00:00"
+      },
+      {
+        "opened": "2023.02.24 19:00:00",
+        "side": "buy",
+        "net": 18.11,
+        "prior_24_closed_bar_move_pips": -38.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-02-24T18:00:00"
+      },
+      {
+        "opened": "2023.03.01 12:00:00",
+        "side": "sell",
+        "net": -48.53,
+        "prior_24_closed_bar_move_pips": 36.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-01T11:00:00"
+      },
+      {
+        "opened": "2023.03.01 16:00:00",
+        "side": "sell",
+        "net": 32.98,
+        "prior_24_closed_bar_move_pips": 40.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-01T15:00:00"
+      },
+      {
+        "opened": "2023.03.02 17:00:00",
+        "side": "buy",
+        "net": 22.86,
+        "prior_24_closed_bar_move_pips": -66.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-02T16:00:00"
+      },
+      {
+        "opened": "2023.03.06 20:00:00",
+        "side": "sell",
+        "net": 16.6,
+        "prior_24_closed_bar_move_pips": 60.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-06T19:00:00"
+      },
+      {
+        "opened": "2023.03.07 22:00:00",
+        "side": "buy",
+        "net": -7.52,
+        "prior_24_closed_bar_move_pips": -124.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-07T21:00:00"
+      },
+      {
+        "opened": "2023.03.10 19:00:00",
+        "side": "sell",
+        "net": -50.7,
+        "prior_24_closed_bar_move_pips": 83.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-10T18:00:00"
+      },
+      {
+        "opened": "2023.03.13 06:00:00",
+        "side": "sell",
+        "net": 46.6,
+        "prior_24_closed_bar_move_pips": 120.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-13T05:00:00"
+      },
+      {
+        "opened": "2023.03.15 18:00:00",
+        "side": "buy",
+        "net": 64.59,
+        "prior_24_closed_bar_move_pips": -187.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-15T17:00:00"
+      },
+      {
+        "opened": "2023.03.20 18:00:00",
+        "side": "sell",
+        "net": 14.24,
+        "prior_24_closed_bar_move_pips": 87.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-20T17:00:00"
+      },
+      {
+        "opened": "2023.03.21 16:00:00",
+        "side": "sell",
+        "net": 18.96,
+        "prior_24_closed_bar_move_pips": 53.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-21T15:00:00"
+      },
+      {
+        "opened": "2023.03.22 15:00:00",
+        "side": "sell",
+        "net": -49.88,
+        "prior_24_closed_bar_move_pips": 0.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-22T14:00:00"
+      },
+      {
+        "opened": "2023.03.22 23:01:21",
+        "side": "sell",
+        "net": -44.2,
+        "prior_24_closed_bar_move_pips": 90.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-22T22:00:00"
+      },
+      {
+        "opened": "2023.03.24 14:00:00",
+        "side": "buy",
+        "net": 58.99,
+        "prior_24_closed_bar_move_pips": -137.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-24T13:00:00"
+      },
+      {
+        "opened": "2023.03.28 17:00:00",
+        "side": "sell",
+        "net": -50.0,
+        "prior_24_closed_bar_move_pips": 40.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-28T16:00:00"
+      },
+      {
+        "opened": "2023.03.30 19:00:00",
+        "side": "sell",
+        "net": -49.14,
+        "prior_24_closed_bar_move_pips": 73.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-03-30T18:00:00"
+      },
+      {
+        "opened": "2023.04.03 04:00:00",
+        "side": "buy",
+        "net": 42.5,
+        "prior_24_closed_bar_move_pips": -101.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-03T03:00:00"
+      },
+      {
+        "opened": "2023.04.10 20:00:00",
+        "side": "buy",
+        "net": 67.92,
+        "prior_24_closed_bar_move_pips": -62.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-10T19:00:00"
+      },
+      {
+        "opened": "2023.04.12 21:00:00",
+        "side": "sell",
+        "net": 21.78,
+        "prior_24_closed_bar_move_pips": 83.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-12T20:00:00"
+      },
+      {
+        "opened": "2023.04.13 14:00:00",
+        "side": "sell",
+        "net": -52.38,
+        "prior_24_closed_bar_move_pips": 89.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-13T13:00:00"
+      },
+      {
+        "opened": "2023.04.13 18:00:00",
+        "side": "sell",
+        "net": -47.88,
+        "prior_24_closed_bar_move_pips": 71.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-13T17:00:00"
+      },
+      {
+        "opened": "2023.04.14 21:00:00",
+        "side": "buy",
+        "net": 8.33,
+        "prior_24_closed_bar_move_pips": -65.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-14T20:00:00"
+      },
+      {
+        "opened": "2023.04.17 21:00:04",
+        "side": "buy",
+        "net": 24.95,
+        "prior_24_closed_bar_move_pips": -63.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-17T20:00:00"
+      },
+      {
+        "opened": "2023.04.25 21:00:00",
+        "side": "buy",
+        "net": 41.64,
+        "prior_24_closed_bar_move_pips": -75.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-25T20:00:00"
+      },
+      {
+        "opened": "2023.04.26 15:00:00",
+        "side": "sell",
+        "net": -49.5,
+        "prior_24_closed_bar_move_pips": 29.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-26T14:00:00"
+      },
+      {
+        "opened": "2023.04.26 18:00:00",
+        "side": "sell",
+        "net": -3.9,
+        "prior_24_closed_bar_move_pips": 66.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-26T17:00:00"
+      },
+      {
+        "opened": "2023.04.28 16:00:00",
+        "side": "buy",
+        "net": 94.32,
+        "prior_24_closed_bar_move_pips": -28.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-04-28T15:00:00"
+      },
+      {
+        "opened": "2023.05.04 06:00:00",
+        "side": "sell",
+        "net": 49.59,
+        "prior_24_closed_bar_move_pips": 58.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-04T05:00:00"
+      },
+      {
+        "opened": "2023.05.05 17:00:00",
+        "side": "buy",
+        "net": 70.14,
+        "prior_24_closed_bar_move_pips": -32.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-05T16:00:00"
+      },
+      {
+        "opened": "2023.05.09 17:00:00",
+        "side": "buy",
+        "net": 18.54,
+        "prior_24_closed_bar_move_pips": -81.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-09T16:00:00"
+      },
+      {
+        "opened": "2023.05.11 18:00:00",
+        "side": "buy",
+        "net": 12.41,
+        "prior_24_closed_bar_move_pips": -54.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-11T17:00:00"
+      },
+      {
+        "opened": "2023.05.12 21:00:00",
+        "side": "buy",
+        "net": 29.28,
+        "prior_24_closed_bar_move_pips": -58.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-12T20:00:00"
+      },
+      {
+        "opened": "2023.05.17 14:00:00",
+        "side": "buy",
+        "net": -51.84,
+        "prior_24_closed_bar_move_pips": -64.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-17T13:00:00"
+      },
+      {
+        "opened": "2023.05.18 19:00:00",
+        "side": "buy",
+        "net": 13.64,
+        "prior_24_closed_bar_move_pips": -54.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-18T18:00:00"
+      },
+      {
+        "opened": "2023.05.23 17:00:00",
+        "side": "buy",
+        "net": -50.5,
+        "prior_24_closed_bar_move_pips": -30.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-23T16:00:00"
+      },
+      {
+        "opened": "2023.05.25 12:00:00",
+        "side": "buy",
+        "net": -49.98,
+        "prior_24_closed_bar_move_pips": -54.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-25T11:00:00"
+      },
+      {
+        "opened": "2023.05.31 13:00:00",
+        "side": "buy",
+        "net": -49.41,
+        "prior_24_closed_bar_move_pips": -43.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-05-31T12:00:00"
+      },
+      {
+        "opened": "2023.06.01 22:00:00",
+        "side": "sell",
+        "net": 7.38,
+        "prior_24_closed_bar_move_pips": 87.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-01T21:00:00"
+      },
+      {
+        "opened": "2023.06.05 18:00:00",
+        "side": "buy",
+        "net": 25.25,
+        "prior_24_closed_bar_move_pips": -12.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-05T17:00:00"
+      },
+      {
+        "opened": "2023.06.07 18:00:00",
+        "side": "sell",
+        "net": 34.8,
+        "prior_24_closed_bar_move_pips": 16.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-07T17:00:00"
+      },
+      {
+        "opened": "2023.06.08 21:00:00",
+        "side": "sell",
+        "net": 5.75,
+        "prior_24_closed_bar_move_pips": 79.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-08T20:00:00"
+      },
+      {
+        "opened": "2023.06.12 14:00:00",
+        "side": "sell",
+        "net": 61.07,
+        "prior_24_closed_bar_move_pips": 11.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-12T13:00:00"
+      },
+      {
+        "opened": "2023.06.13 13:00:00",
+        "side": "sell",
+        "net": -50.4,
+        "prior_24_closed_bar_move_pips": 20.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-13T12:00:00"
+      },
+      {
+        "opened": "2023.06.14 21:00:00",
+        "side": "sell",
+        "net": 111.0,
+        "prior_24_closed_bar_move_pips": 66.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-14T20:00:00"
+      },
+      {
+        "opened": "2023.06.15 21:00:00",
+        "side": "sell",
+        "net": 26.55,
+        "prior_24_closed_bar_move_pips": 87.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-15T20:00:00"
+      },
+      {
+        "opened": "2023.06.22 00:00:00",
+        "side": "sell",
+        "net": -53.6,
+        "prior_24_closed_bar_move_pips": 67.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-21T23:00:00"
+      },
+      {
+        "opened": "2023.06.23 14:00:00",
+        "side": "buy",
+        "net": 74.82,
+        "prior_24_closed_bar_move_pips": -136.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-23T13:00:00"
+      },
+      {
+        "opened": "2023.06.27 15:00:00",
+        "side": "sell",
+        "net": -50.46,
+        "prior_24_closed_bar_move_pips": 27.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-27T14:00:00"
+      },
+      {
+        "opened": "2023.06.27 18:00:00",
+        "side": "sell",
+        "net": 5.5,
+        "prior_24_closed_bar_move_pips": 40.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-06-27T17:00:00"
+      },
+      {
+        "opened": "2023.07.07 22:00:00",
+        "side": "sell",
+        "net": 33.92,
+        "prior_24_closed_bar_move_pips": 86.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-07T21:00:00"
+      },
+      {
+        "opened": "2023.07.10 23:00:00",
+        "side": "sell",
+        "net": -50.22,
+        "prior_24_closed_bar_move_pips": 31.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-10T22:00:00"
+      },
+      {
+        "opened": "2023.07.12 21:00:00",
+        "side": "sell",
+        "net": -51.68,
+        "prior_24_closed_bar_move_pips": 123.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-12T20:00:00"
+      },
+      {
+        "opened": "2023.07.13 19:00:00",
+        "side": "sell",
+        "net": -50.82,
+        "prior_24_closed_bar_move_pips": 70.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-13T18:00:00"
+      },
+      {
+        "opened": "2023.07.13 22:00:00",
+        "side": "sell",
+        "net": 24.8,
+        "prior_24_closed_bar_move_pips": 84.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-13T21:00:00"
+      },
+      {
+        "opened": "2023.07.20 21:00:00",
+        "side": "buy",
+        "net": -2.24,
+        "prior_24_closed_bar_move_pips": -68.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-20T20:00:00"
+      },
+      {
+        "opened": "2023.07.27 14:00:00",
+        "side": "sell",
+        "net": 187.2,
+        "prior_24_closed_bar_move_pips": 55.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-27T13:00:00"
+      },
+      {
+        "opened": "2023.07.27 20:00:00",
+        "side": "buy",
+        "net": -50.01,
+        "prior_24_closed_bar_move_pips": -81.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-07-27T19:00:00"
+      },
+      {
+        "opened": "2023.08.01 17:00:00",
+        "side": "buy",
+        "net": 17.25,
+        "prior_24_closed_bar_move_pips": -65.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-01T16:00:00"
+      },
+      {
+        "opened": "2023.08.02 19:00:00",
+        "side": "buy",
+        "net": -49.58,
+        "prior_24_closed_bar_move_pips": -32.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-02T18:00:00"
+      },
+      {
+        "opened": "2023.08.04 21:00:00",
+        "side": "sell",
+        "net": 58.86,
+        "prior_24_closed_bar_move_pips": 81.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-04T20:00:00"
+      },
+      {
+        "opened": "2023.08.10 15:00:00",
+        "side": "sell",
+        "net": -54.72,
+        "prior_24_closed_bar_move_pips": 46.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-10T14:00:00"
+      },
+      {
+        "opened": "2023.08.10 17:00:00",
+        "side": "sell",
+        "net": 119.2,
+        "prior_24_closed_bar_move_pips": 59.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-10T16:00:00"
+      },
+      {
+        "opened": "2023.08.14 18:00:00",
+        "side": "buy",
+        "net": 44.29,
+        "prior_24_closed_bar_move_pips": -69.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-14T17:00:00"
+      },
+      {
+        "opened": "2023.08.17 00:00:00",
+        "side": "buy",
+        "net": 8.74,
+        "prior_24_closed_bar_move_pips": -25.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-16T23:00:00"
+      },
+      {
+        "opened": "2023.08.23 15:00:00",
+        "side": "buy",
+        "net": 96.32,
+        "prior_24_closed_bar_move_pips": -73.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-23T14:00:00"
+      },
+      {
+        "opened": "2023.08.30 00:00:00",
+        "side": "sell",
+        "net": -51.12,
+        "prior_24_closed_bar_move_pips": 61.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-29T23:00:00"
+      },
+      {
+        "opened": "2023.08.31 18:00:00",
+        "side": "buy",
+        "net": -52.25,
+        "prior_24_closed_bar_move_pips": -74.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-08-31T17:00:00"
+      },
+      {
+        "opened": "2023.09.01 23:00:00",
+        "side": "buy",
+        "net": 34.22,
+        "prior_24_closed_bar_move_pips": -68.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-01T22:00:00"
+      },
+      {
+        "opened": "2023.09.05 16:00:00",
+        "side": "buy",
+        "net": -52.78,
+        "prior_24_closed_bar_move_pips": -53.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-05T15:00:00"
+      },
+      {
+        "opened": "2023.09.05 19:00:00",
+        "side": "buy",
+        "net": 13.46,
+        "prior_24_closed_bar_move_pips": -72.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-05T18:00:00"
+      },
+      {
+        "opened": "2023.09.07 18:00:00",
+        "side": "buy",
+        "net": 30.32,
+        "prior_24_closed_bar_move_pips": -5.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-07T17:00:00"
+      },
+      {
+        "opened": "2023.09.14 22:00:00",
+        "side": "buy",
+        "net": 44.08,
+        "prior_24_closed_bar_move_pips": -97.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-14T21:00:00"
+      },
+      {
+        "opened": "2023.09.20 19:00:00",
+        "side": "sell",
+        "net": -52.14,
+        "prior_24_closed_bar_move_pips": 31.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-20T18:00:00"
+      },
+      {
+        "opened": "2023.09.20 21:00:00",
+        "side": "sell",
+        "net": 112.0,
+        "prior_24_closed_bar_move_pips": 42.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-20T20:00:00"
+      },
+      {
+        "opened": "2023.09.21 05:00:00",
+        "side": "buy",
+        "net": 42.18,
+        "prior_24_closed_bar_move_pips": -49.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-21T04:00:00"
+      },
+      {
+        "opened": "2023.09.27 16:00:00",
+        "side": "buy",
+        "net": -52.08,
+        "prior_24_closed_bar_move_pips": -59.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-27T15:00:00"
+      },
+      {
+        "opened": "2023.09.27 22:00:00",
+        "side": "buy",
+        "net": 3.13,
+        "prior_24_closed_bar_move_pips": -59.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-27T21:00:00"
+      },
+      {
+        "opened": "2023.09.29 14:00:00",
+        "side": "sell",
+        "net": 87.42,
+        "prior_24_closed_bar_move_pips": 69.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-09-29T13:00:00"
+      },
+      {
+        "opened": "2023.10.02 21:00:00",
+        "side": "buy",
+        "net": -51.54,
+        "prior_24_closed_bar_move_pips": -69.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-02T20:00:00"
+      },
+      {
+        "opened": "2023.10.12 20:00:00",
+        "side": "buy",
+        "net": 6.99,
+        "prior_24_closed_bar_move_pips": -58.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-12T19:00:00"
+      },
+      {
+        "opened": "2023.10.19 22:00:00",
+        "side": "sell",
+        "net": 9.12,
+        "prior_24_closed_bar_move_pips": 44.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-19T21:00:00"
+      },
+      {
+        "opened": "2023.10.23 23:00:00",
+        "side": "sell",
+        "net": -52.06,
+        "prior_24_closed_bar_move_pips": 73.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-23T22:00:00"
+      },
+      {
+        "opened": "2023.10.25 14:00:00",
+        "side": "buy",
+        "net": -64.42,
+        "prior_24_closed_bar_move_pips": -51.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-25T13:00:00"
+      },
+      {
+        "opened": "2023.10.26 08:00:00",
+        "side": "buy",
+        "net": -51.6,
+        "prior_24_closed_bar_move_pips": -60.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-26T07:00:00"
+      },
+      {
+        "opened": "2023.10.30 19:00:00",
+        "side": "sell",
+        "net": 12.18,
+        "prior_24_closed_bar_move_pips": 15.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-30T18:00:00"
+      },
+      {
+        "opened": "2023.10.31 14:00:00",
+        "side": "sell",
+        "net": 124.08,
+        "prior_24_closed_bar_move_pips": 70.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-10-31T13:00:00"
+      },
+      {
+        "opened": "2023.11.01 17:00:00",
+        "side": "buy",
+        "net": -51.74,
+        "prior_24_closed_bar_move_pips": -49.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-01T16:00:00"
+      },
+      {
+        "opened": "2023.11.02 16:00:00",
+        "side": "sell",
+        "net": 70.8,
+        "prior_24_closed_bar_move_pips": 116.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-02T15:00:00"
+      },
+      {
+        "opened": "2023.11.03 20:00:00",
+        "side": "sell",
+        "net": 1.02,
+        "prior_24_closed_bar_move_pips": 108.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-03T19:00:00"
+      },
+      {
+        "opened": "2023.11.07 15:00:00",
+        "side": "buy",
+        "net": 66.64,
+        "prior_24_closed_bar_move_pips": -65.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-07T14:00:00"
+      },
+      {
+        "opened": "2023.11.14 21:00:02",
+        "side": "sell",
+        "net": 27.84,
+        "prior_24_closed_bar_move_pips": 168.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-14T20:00:00"
+      },
+      {
+        "opened": "2023.11.21 07:00:00",
+        "side": "sell",
+        "net": 44.1,
+        "prior_24_closed_bar_move_pips": 36.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-21T06:00:00"
+      },
+      {
+        "opened": "2023.11.28 20:00:00",
+        "side": "sell",
+        "net": -52.8,
+        "prior_24_closed_bar_move_pips": 52.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-28T19:00:00"
+      },
+      {
+        "opened": "2023.11.30 15:00:00",
+        "side": "buy",
+        "net": -51.26,
+        "prior_24_closed_bar_move_pips": -59.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-11-30T14:00:00"
+      },
+      {
+        "opened": "2023.12.01 19:00:00",
+        "side": "buy",
+        "net": 15.52,
+        "prior_24_closed_bar_move_pips": -29.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-01T18:00:00"
+      },
+      {
+        "opened": "2023.12.12 14:00:00",
+        "side": "sell",
+        "net": -52.82,
+        "prior_24_closed_bar_move_pips": 27.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-12T13:00:00"
+      },
+      {
+        "opened": "2023.12.14 01:00:00",
+        "side": "sell",
+        "net": -51.84,
+        "prior_24_closed_bar_move_pips": 81.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-14T00:00:00"
+      },
+      {
+        "opened": "2023.12.14 21:00:00",
+        "side": "sell",
+        "net": 40.35,
+        "prior_24_closed_bar_move_pips": 196.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-14T20:00:00"
+      },
+      {
+        "opened": "2023.12.19 19:00:00",
+        "side": "sell",
+        "net": 18.17,
+        "prior_24_closed_bar_move_pips": 58.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-19T18:00:00"
+      },
+      {
+        "opened": "2023.12.22 15:00:00",
+        "side": "sell",
+        "net": -52.14,
+        "prior_24_closed_bar_move_pips": 38.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-22T14:00:00"
+      },
+      {
+        "opened": "2023.12.22 18:00:00",
+        "side": "sell",
+        "net": 10.08,
+        "prior_24_closed_bar_move_pips": 21.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-22T17:00:00"
+      },
+      {
+        "opened": "2023.12.26 23:00:00",
+        "side": "sell",
+        "net": -52.8,
+        "prior_24_closed_bar_move_pips": 29.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-26T22:00:00"
+      },
+      {
+        "opened": "2023.12.27 20:00:00",
+        "side": "sell",
+        "net": -52.25,
+        "prior_24_closed_bar_move_pips": 70.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-27T19:00:00"
+      },
+      {
+        "opened": "2023.12.28 13:00:00",
+        "side": "sell",
+        "net": 47.12,
+        "prior_24_closed_bar_move_pips": 71.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2023-12-28T12:00:00"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "count": 127,
+    "net_usd": -506.18,
+    "median_holding_hours": 9.0,
+    "mean_holding_hours": 11.57,
+    "held_over_24h": 10,
+    "direction_groups": {
+      "against_prior_move": {
+        "count": 126,
+        "net_usd": -542.5,
+        "mean_usd": -4.31,
+        "wins": 60
+      },
+      "flat": {
+        "count": 1,
+        "net_usd": 36.32,
+        "mean_usd": 36.32,
+        "wins": 1
+      }
+    },
+    "observations": [
+      {
+        "opened": "2024.01.02 17:00:00",
+        "side": "buy",
+        "net": -4.63,
+        "prior_24_closed_bar_move_pips": -106.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-02T16:00:00"
+      },
+      {
+        "opened": "2024.01.03 16:00:00",
+        "side": "buy",
+        "net": -49.92,
+        "prior_24_closed_bar_move_pips": -31.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-03T15:00:00"
+      },
+      {
+        "opened": "2024.01.03 19:00:00",
+        "side": "buy",
+        "net": 34.98,
+        "prior_24_closed_bar_move_pips": -48.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-03T18:00:00"
+      },
+      {
+        "opened": "2024.01.04 13:00:00",
+        "side": "sell",
+        "net": 24.92,
+        "prior_24_closed_bar_move_pips": 27.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-04T12:00:00"
+      },
+      {
+        "opened": "2024.01.05 19:00:00",
+        "side": "sell",
+        "net": 36.32,
+        "prior_24_closed_bar_move_pips": 0.0,
+        "group": "flat",
+        "last_closed_bar": "2024-01-05T18:00:00"
+      },
+      {
+        "opened": "2024.01.16 14:00:00",
+        "side": "buy",
+        "net": -48.53,
+        "prior_24_closed_bar_move_pips": -53.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-16T13:00:00"
+      },
+      {
+        "opened": "2024.01.23 20:00:00",
+        "side": "buy",
+        "net": 54.86,
+        "prior_24_closed_bar_move_pips": -64.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-23T19:00:00"
+      },
+      {
+        "opened": "2024.01.24 17:00:00",
+        "side": "sell",
+        "net": 50.6,
+        "prior_24_closed_bar_move_pips": 50.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-24T16:00:00"
+      },
+      {
+        "opened": "2024.01.25 22:00:00",
+        "side": "buy",
+        "net": 16.26,
+        "prior_24_closed_bar_move_pips": -52.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-25T21:00:00"
+      },
+      {
+        "opened": "2024.01.29 19:00:00",
+        "side": "buy",
+        "net": 72.6,
+        "prior_24_closed_bar_move_pips": -59.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-29T18:00:00"
+      },
+      {
+        "opened": "2024.01.31 18:00:00",
+        "side": "sell",
+        "net": 111.3,
+        "prior_24_closed_bar_move_pips": 24.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-01-31T17:00:00"
+      },
+      {
+        "opened": "2024.02.02 21:00:00",
+        "side": "buy",
+        "net": -50.78,
+        "prior_24_closed_bar_move_pips": -81.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-02T20:00:00"
+      },
+      {
+        "opened": "2024.02.05 14:00:00",
+        "side": "buy",
+        "net": -50.7,
+        "prior_24_closed_bar_move_pips": -128.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-05T13:00:00"
+      },
+      {
+        "opened": "2024.02.05 17:00:00",
+        "side": "buy",
+        "net": -47.7,
+        "prior_24_closed_bar_move_pips": -66.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-05T16:00:00"
+      },
+      {
+        "opened": "2024.02.05 19:00:00",
+        "side": "buy",
+        "net": 37.6,
+        "prior_24_closed_bar_move_pips": -50.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-05T18:00:00"
+      },
+      {
+        "opened": "2024.02.15 18:00:00",
+        "side": "sell",
+        "net": 5.32,
+        "prior_24_closed_bar_move_pips": 40.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-15T17:00:00"
+      },
+      {
+        "opened": "2024.02.20 18:00:00",
+        "side": "sell",
+        "net": 30.24,
+        "prior_24_closed_bar_move_pips": 55.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-20T17:00:00"
+      },
+      {
+        "opened": "2024.02.22 12:00:00",
+        "side": "sell",
+        "net": 88.8,
+        "prior_24_closed_bar_move_pips": 53.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-22T11:00:00"
+      },
+      {
+        "opened": "2024.02.26 17:00:00",
+        "side": "sell",
+        "net": -51.6,
+        "prior_24_closed_bar_move_pips": 20.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-26T16:00:00"
+      },
+      {
+        "opened": "2024.02.28 10:00:00",
+        "side": "buy",
+        "net": -50.88,
+        "prior_24_closed_bar_move_pips": -33.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-28T09:00:00"
+      },
+      {
+        "opened": "2024.02.28 13:00:00",
+        "side": "buy",
+        "net": 58.0,
+        "prior_24_closed_bar_move_pips": -36.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-02-28T12:00:00"
+      },
+      {
+        "opened": "2024.03.06 20:00:00",
+        "side": "sell",
+        "net": 25.2,
+        "prior_24_closed_bar_move_pips": 42.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-06T19:00:00"
+      },
+      {
+        "opened": "2024.03.13 21:00:00",
+        "side": "sell",
+        "net": 28.35,
+        "prior_24_closed_bar_move_pips": 26.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-13T20:00:00"
+      },
+      {
+        "opened": "2024.03.14 20:00:00",
+        "side": "buy",
+        "net": 36.58,
+        "prior_24_closed_bar_move_pips": -70.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-14T19:00:00"
+      },
+      {
+        "opened": "2024.03.18 21:00:00",
+        "side": "buy",
+        "net": -52.33,
+        "prior_24_closed_bar_move_pips": -12.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-18T20:00:00"
+      },
+      {
+        "opened": "2024.03.19 13:00:00",
+        "side": "buy",
+        "net": 76.02,
+        "prior_24_closed_bar_move_pips": -55.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-19T12:00:00"
+      },
+      {
+        "opened": "2024.03.21 00:00:00",
+        "side": "sell",
+        "net": -52.26,
+        "prior_24_closed_bar_move_pips": 56.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-20T23:00:00"
+      },
+      {
+        "opened": "2024.03.22 12:00:00",
+        "side": "buy",
+        "net": -50.75,
+        "prior_24_closed_bar_move_pips": -96.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-22T11:00:00"
+      },
+      {
+        "opened": "2024.03.28 13:00:00",
+        "side": "buy",
+        "net": -50.56,
+        "prior_24_closed_bar_move_pips": -43.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-03-28T12:00:00"
+      },
+      {
+        "opened": "2024.04.01 21:00:00",
+        "side": "buy",
+        "net": -50.22,
+        "prior_24_closed_bar_move_pips": -46.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-01T20:00:00"
+      },
+      {
+        "opened": "2024.04.03 22:00:00",
+        "side": "sell",
+        "net": -51.91,
+        "prior_24_closed_bar_move_pips": 71.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-03T21:00:00"
+      },
+      {
+        "opened": "2024.04.04 17:00:00",
+        "side": "sell",
+        "net": 72.89,
+        "prior_24_closed_bar_move_pips": 81.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-04T16:00:00"
+      },
+      {
+        "opened": "2024.04.05 18:00:00",
+        "side": "buy",
+        "net": 53.25,
+        "prior_24_closed_bar_move_pips": -48.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-05T17:00:00"
+      },
+      {
+        "opened": "2024.04.10 21:00:00",
+        "side": "buy",
+        "net": -51.51,
+        "prior_24_closed_bar_move_pips": -101.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-10T20:00:00"
+      },
+      {
+        "opened": "2024.04.11 19:00:00",
+        "side": "buy",
+        "net": -50.07,
+        "prior_24_closed_bar_move_pips": -15.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-11T18:00:00"
+      },
+      {
+        "opened": "2024.04.12 15:00:00",
+        "side": "buy",
+        "net": -50.53,
+        "prior_24_closed_bar_move_pips": -77.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-12T14:00:00"
+      },
+      {
+        "opened": "2024.04.12 17:00:00",
+        "side": "buy",
+        "net": -50.44,
+        "prior_24_closed_bar_move_pips": -91.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-12T16:00:00"
+      },
+      {
+        "opened": "2024.04.15 19:00:00",
+        "side": "buy",
+        "net": -48.75,
+        "prior_24_closed_bar_move_pips": -3.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-15T18:00:00"
+      },
+      {
+        "opened": "2024.04.19 06:00:01",
+        "side": "buy",
+        "net": 82.77,
+        "prior_24_closed_bar_move_pips": -59.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-19T05:00:00"
+      },
+      {
+        "opened": "2024.04.25 13:00:00",
+        "side": "sell",
+        "net": -52.2,
+        "prior_24_closed_bar_move_pips": 43.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-04-25T12:00:00"
+      },
+      {
+        "opened": "2024.05.01 23:00:00",
+        "side": "sell",
+        "net": -49.14,
+        "prior_24_closed_bar_move_pips": 16.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-01T22:00:00"
+      },
+      {
+        "opened": "2024.05.06 18:00:00",
+        "side": "sell",
+        "net": 48.8,
+        "prior_24_closed_bar_move_pips": 14.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-06T17:00:00"
+      },
+      {
+        "opened": "2024.05.13 19:00:00",
+        "side": "sell",
+        "net": 27.74,
+        "prior_24_closed_bar_move_pips": 23.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-13T18:00:00"
+      },
+      {
+        "opened": "2024.05.15 17:00:00",
+        "side": "sell",
+        "net": -50.7,
+        "prior_24_closed_bar_move_pips": 16.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-15T16:00:00"
+      },
+      {
+        "opened": "2024.05.15 22:00:00",
+        "side": "sell",
+        "net": 7.48,
+        "prior_24_closed_bar_move_pips": 58.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-15T21:00:00"
+      },
+      {
+        "opened": "2024.05.24 17:00:00",
+        "side": "sell",
+        "net": -37.05,
+        "prior_24_closed_bar_move_pips": 8.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-24T16:00:00"
+      },
+      {
+        "opened": "2024.05.28 08:00:00",
+        "side": "sell",
+        "net": -49.7,
+        "prior_24_closed_bar_move_pips": 27.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-28T07:00:00"
+      },
+      {
+        "opened": "2024.05.29 23:00:00",
+        "side": "buy",
+        "net": 15.34,
+        "prior_24_closed_bar_move_pips": -59.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-05-29T22:00:00"
+      },
+      {
+        "opened": "2024.06.03 23:00:00",
+        "side": "sell",
+        "net": 25.92,
+        "prior_24_closed_bar_move_pips": 49.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-03T22:00:00"
+      },
+      {
+        "opened": "2024.06.07 21:00:00",
+        "side": "buy",
+        "net": -71.23,
+        "prior_24_closed_bar_move_pips": -87.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-07T20:00:00"
+      },
+      {
+        "opened": "2024.06.11 19:00:00",
+        "side": "buy",
+        "net": 27.64,
+        "prior_24_closed_bar_move_pips": -17.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-11T18:00:00"
+      },
+      {
+        "opened": "2024.06.12 20:00:00",
+        "side": "sell",
+        "net": 81.4,
+        "prior_24_closed_bar_move_pips": 106.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-12T19:00:00"
+      },
+      {
+        "opened": "2024.06.14 14:00:00",
+        "side": "buy",
+        "net": -50.53,
+        "prior_24_closed_bar_move_pips": -96.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-14T13:00:00"
+      },
+      {
+        "opened": "2024.06.14 18:00:00",
+        "side": "buy",
+        "net": 42.53,
+        "prior_24_closed_bar_move_pips": -84.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-14T17:00:00"
+      },
+      {
+        "opened": "2024.06.17 23:00:00",
+        "side": "sell",
+        "net": 36.38,
+        "prior_24_closed_bar_move_pips": 26.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-17T22:00:00"
+      },
+      {
+        "opened": "2024.06.20 13:00:00",
+        "side": "buy",
+        "net": -49.49,
+        "prior_24_closed_bar_move_pips": -12.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-20T12:00:00"
+      },
+      {
+        "opened": "2024.06.21 12:00:00",
+        "side": "buy",
+        "net": -49.68,
+        "prior_24_closed_bar_move_pips": -25.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-21T11:00:00"
+      },
+      {
+        "opened": "2024.06.24 18:00:00",
+        "side": "sell",
+        "net": -60.52,
+        "prior_24_closed_bar_move_pips": 48.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-24T17:00:00"
+      },
+      {
+        "opened": "2024.06.26 15:00:00",
+        "side": "buy",
+        "net": -50.02,
+        "prior_24_closed_bar_move_pips": -15.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-26T14:00:00"
+      },
+      {
+        "opened": "2024.06.26 18:00:00",
+        "side": "buy",
+        "net": 23.67,
+        "prior_24_closed_bar_move_pips": -20.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-06-26T17:00:00"
+      },
+      {
+        "opened": "2024.07.01 07:00:00",
+        "side": "sell",
+        "net": -47.5,
+        "prior_24_closed_bar_move_pips": 60.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-01T06:00:00"
+      },
+      {
+        "opened": "2024.07.03 20:00:00",
+        "side": "sell",
+        "net": -49.84,
+        "prior_24_closed_bar_move_pips": 63.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-03T19:00:00"
+      },
+      {
+        "opened": "2024.07.04 21:00:00",
+        "side": "sell",
+        "net": -50.47,
+        "prior_24_closed_bar_move_pips": 28.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-04T20:00:00"
+      },
+      {
+        "opened": "2024.07.05 12:00:00",
+        "side": "sell",
+        "net": -48.36,
+        "prior_24_closed_bar_move_pips": 26.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-05T11:00:00"
+      },
+      {
+        "opened": "2024.07.11 13:00:00",
+        "side": "sell",
+        "net": -48.14,
+        "prior_24_closed_bar_move_pips": 28.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-11T12:00:00"
+      },
+      {
+        "opened": "2024.07.11 18:00:00",
+        "side": "sell",
+        "net": 33.25,
+        "prior_24_closed_bar_move_pips": 55.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-11T17:00:00"
+      },
+      {
+        "opened": "2024.07.12 19:00:00",
+        "side": "sell",
+        "net": 47.26,
+        "prior_24_closed_bar_move_pips": 31.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-12T18:00:00"
+      },
+      {
+        "opened": "2024.07.17 14:00:00",
+        "side": "sell",
+        "net": -48.51,
+        "prior_24_closed_bar_move_pips": 31.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-17T13:00:00"
+      },
+      {
+        "opened": "2024.07.19 00:00:00",
+        "side": "buy",
+        "net": -48.84,
+        "prior_24_closed_bar_move_pips": -42.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-18T23:00:00"
+      },
+      {
+        "opened": "2024.07.23 19:00:00",
+        "side": "buy",
+        "net": -8.22,
+        "prior_24_closed_bar_move_pips": -25.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-23T18:00:00"
+      },
+      {
+        "opened": "2024.07.29 18:00:00",
+        "side": "buy",
+        "net": 20.89,
+        "prior_24_closed_bar_move_pips": -40.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-07-29T17:00:00"
+      },
+      {
+        "opened": "2024.08.01 14:00:00",
+        "side": "buy",
+        "net": 18.34,
+        "prior_24_closed_bar_move_pips": -48.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-01T13:00:00"
+      },
+      {
+        "opened": "2024.08.02 20:00:00",
+        "side": "sell",
+        "net": -46.44,
+        "prior_24_closed_bar_move_pips": 125.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-02T19:00:00"
+      },
+      {
+        "opened": "2024.08.05 14:00:00",
+        "side": "sell",
+        "net": -48.0,
+        "prior_24_closed_bar_move_pips": 125.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-05T13:00:00"
+      },
+      {
+        "opened": "2024.08.05 17:00:00",
+        "side": "sell",
+        "net": 22.1,
+        "prior_24_closed_bar_move_pips": 72.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-05T16:00:00"
+      },
+      {
+        "opened": "2024.08.08 18:00:00",
+        "side": "buy",
+        "net": 35.11,
+        "prior_24_closed_bar_move_pips": -25.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-08T17:00:00"
+      },
+      {
+        "opened": "2024.08.14 00:00:00",
+        "side": "sell",
+        "net": -44.64,
+        "prior_24_closed_bar_move_pips": 61.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-13T23:00:00"
+      },
+      {
+        "opened": "2024.08.14 14:00:00",
+        "side": "sell",
+        "net": -52.82,
+        "prior_24_closed_bar_move_pips": 98.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-14T13:00:00"
+      },
+      {
+        "opened": "2024.08.14 18:00:00",
+        "side": "sell",
+        "net": 55.12,
+        "prior_24_closed_bar_move_pips": 79.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-14T17:00:00"
+      },
+      {
+        "opened": "2024.08.19 01:00:00",
+        "side": "sell",
+        "net": -47.52,
+        "prior_24_closed_bar_move_pips": 53.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-19T00:00:00"
+      },
+      {
+        "opened": "2024.08.19 23:00:00",
+        "side": "sell",
+        "net": 21.75,
+        "prior_24_closed_bar_move_pips": 59.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-19T22:00:00"
+      },
+      {
+        "opened": "2024.08.20 19:00:00",
+        "side": "sell",
+        "net": -46.98,
+        "prior_24_closed_bar_move_pips": 36.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-20T18:00:00"
+      },
+      {
+        "opened": "2024.08.20 22:00:00",
+        "side": "sell",
+        "net": 15.66,
+        "prior_24_closed_bar_move_pips": 39.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-20T21:00:00"
+      },
+      {
+        "opened": "2024.08.21 23:00:00",
+        "side": "sell",
+        "net": 27.72,
+        "prior_24_closed_bar_move_pips": 27.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-21T22:00:00"
+      },
+      {
+        "opened": "2024.08.23 22:00:00",
+        "side": "sell",
+        "net": 11.52,
+        "prior_24_closed_bar_move_pips": 76.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-23T21:00:00"
+      },
+      {
+        "opened": "2024.08.28 17:00:00",
+        "side": "buy",
+        "net": 47.26,
+        "prior_24_closed_bar_move_pips": -57.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-28T16:00:00"
+      },
+      {
+        "opened": "2024.08.29 19:00:00",
+        "side": "buy",
+        "net": -1.08,
+        "prior_24_closed_bar_move_pips": -41.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-08-29T18:00:00"
+      },
+      {
+        "opened": "2024.09.03 16:00:00",
+        "side": "buy",
+        "net": 56.76,
+        "prior_24_closed_bar_move_pips": -20.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-03T15:00:00"
+      },
+      {
+        "opened": "2024.09.05 13:00:00",
+        "side": "sell",
+        "net": -47.84,
+        "prior_24_closed_bar_move_pips": 41.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-05T12:00:00"
+      },
+      {
+        "opened": "2024.09.09 13:00:00",
+        "side": "buy",
+        "net": -49.78,
+        "prior_24_closed_bar_move_pips": -57.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-09T12:00:00"
+      },
+      {
+        "opened": "2024.09.09 15:00:00",
+        "side": "buy",
+        "net": -47.09,
+        "prior_24_closed_bar_move_pips": -62.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-09T14:00:00"
+      },
+      {
+        "opened": "2024.09.13 01:00:00",
+        "side": "sell",
+        "net": -46.75,
+        "prior_24_closed_bar_move_pips": 60.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-13T00:00:00"
+      },
+      {
+        "opened": "2024.09.16 08:00:00",
+        "side": "sell",
+        "net": -46.62,
+        "prior_24_closed_bar_move_pips": 12.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-16T07:00:00"
+      },
+      {
+        "opened": "2024.09.16 13:00:00",
+        "side": "sell",
+        "net": -47.25,
+        "prior_24_closed_bar_move_pips": 28.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-16T12:00:00"
+      },
+      {
+        "opened": "2024.09.25 00:00:35",
+        "side": "sell",
+        "net": -46.0,
+        "prior_24_closed_bar_move_pips": 68.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-24T23:00:00"
+      },
+      {
+        "opened": "2024.09.26 00:01:00",
+        "side": "buy",
+        "net": 24.2,
+        "prior_24_closed_bar_move_pips": -46.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-09-25T23:00:00"
+      },
+      {
+        "opened": "2024.10.01 18:00:00",
+        "side": "buy",
+        "net": -46.74,
+        "prior_24_closed_bar_move_pips": -81.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-01T17:00:00"
+      },
+      {
+        "opened": "2024.10.02 19:00:00",
+        "side": "buy",
+        "net": -46.44,
+        "prior_24_closed_bar_move_pips": -17.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-02T18:00:00"
+      },
+      {
+        "opened": "2024.10.04 20:00:00",
+        "side": "buy",
+        "net": 20.06,
+        "prior_24_closed_bar_move_pips": -70.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-04T19:00:00"
+      },
+      {
+        "opened": "2024.10.10 21:00:01",
+        "side": "buy",
+        "net": 28.12,
+        "prior_24_closed_bar_move_pips": -19.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-10T20:00:00"
+      },
+      {
+        "opened": "2024.10.16 23:00:00",
+        "side": "buy",
+        "net": 16.21,
+        "prior_24_closed_bar_move_pips": -29.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-16T22:00:00"
+      },
+      {
+        "opened": "2024.10.17 19:00:00",
+        "side": "buy",
+        "net": 2.37,
+        "prior_24_closed_bar_move_pips": -35.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-17T18:00:00"
+      },
+      {
+        "opened": "2024.10.21 23:00:00",
+        "side": "buy",
+        "net": 29.86,
+        "prior_24_closed_bar_move_pips": -48.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-21T22:00:00"
+      },
+      {
+        "opened": "2024.10.23 16:00:00",
+        "side": "buy",
+        "net": 38.5,
+        "prior_24_closed_bar_move_pips": -37.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-23T15:00:00"
+      },
+      {
+        "opened": "2024.10.25 00:00:00",
+        "side": "sell",
+        "net": 28.86,
+        "prior_24_closed_bar_move_pips": 45.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-24T23:00:00"
+      },
+      {
+        "opened": "2024.10.31 16:00:00",
+        "side": "sell",
+        "net": -45.76,
+        "prior_24_closed_bar_move_pips": 16.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-10-31T15:00:00"
+      },
+      {
+        "opened": "2024.11.05 22:00:00",
+        "side": "sell",
+        "net": 268.83,
+        "prior_24_closed_bar_move_pips": 52.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-05T21:00:00"
+      },
+      {
+        "opened": "2024.11.06 07:00:00",
+        "side": "buy",
+        "net": -48.5,
+        "prior_24_closed_bar_move_pips": -97.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-06T06:00:00"
+      },
+      {
+        "opened": "2024.11.06 10:00:00",
+        "side": "buy",
+        "net": 1.99,
+        "prior_24_closed_bar_move_pips": -154.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-06T09:00:00"
+      },
+      {
+        "opened": "2024.11.08 22:00:00",
+        "side": "buy",
+        "net": -47.72,
+        "prior_24_closed_bar_move_pips": -67.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-08T21:00:00"
+      },
+      {
+        "opened": "2024.11.11 18:00:00",
+        "side": "buy",
+        "net": -47.06,
+        "prior_24_closed_bar_move_pips": -101.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-11T17:00:00"
+      },
+      {
+        "opened": "2024.11.12 11:00:00",
+        "side": "buy",
+        "net": -47.1,
+        "prior_24_closed_bar_move_pips": -55.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-12T10:00:00"
+      },
+      {
+        "opened": "2024.11.12 14:00:00",
+        "side": "buy",
+        "net": -47.06,
+        "prior_24_closed_bar_move_pips": -43.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-12T13:00:00"
+      },
+      {
+        "opened": "2024.11.12 20:00:00",
+        "side": "buy",
+        "net": 47.45,
+        "prior_24_closed_bar_move_pips": -42.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-12T19:00:00"
+      },
+      {
+        "opened": "2024.11.14 14:00:00",
+        "side": "buy",
+        "net": 48.72,
+        "prior_24_closed_bar_move_pips": -108.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-14T13:00:00"
+      },
+      {
+        "opened": "2024.11.20 19:00:01",
+        "side": "buy",
+        "net": 54.32,
+        "prior_24_closed_bar_move_pips": -57.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-20T18:00:00"
+      },
+      {
+        "opened": "2024.11.22 13:00:00",
+        "side": "buy",
+        "net": -46.41,
+        "prior_24_closed_bar_move_pips": -91.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-22T12:00:00"
+      },
+      {
+        "opened": "2024.11.27 17:00:00",
+        "side": "sell",
+        "net": -47.77,
+        "prior_24_closed_bar_move_pips": 50.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-27T16:00:00"
+      },
+      {
+        "opened": "2024.11.27 19:00:00",
+        "side": "sell",
+        "net": 26.91,
+        "prior_24_closed_bar_move_pips": 94.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-11-27T18:00:00"
+      },
+      {
+        "opened": "2024.12.02 18:00:00",
+        "side": "buy",
+        "net": 45.01,
+        "prior_24_closed_bar_move_pips": -92.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-02T17:00:00"
+      },
+      {
+        "opened": "2024.12.05 19:00:00",
+        "side": "sell",
+        "net": -47.4,
+        "prior_24_closed_bar_move_pips": 43.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-05T18:00:00"
+      },
+      {
+        "opened": "2024.12.10 19:00:00",
+        "side": "buy",
+        "net": 45.43,
+        "prior_24_closed_bar_move_pips": -58.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-10T18:00:00"
+      },
+      {
+        "opened": "2024.12.11 11:00:00",
+        "side": "buy",
+        "net": -47.43,
+        "prior_24_closed_bar_move_pips": -32.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-11T10:00:00"
+      },
+      {
+        "opened": "2024.12.19 02:00:00",
+        "side": "buy",
+        "net": 68.76,
+        "prior_24_closed_bar_move_pips": -144.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-19T01:00:00"
+      },
+      {
+        "opened": "2024.12.20 23:00:00",
+        "side": "sell",
+        "net": 24.64,
+        "prior_24_closed_bar_move_pips": 60.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-20T22:00:00"
+      },
+      {
+        "opened": "2024.12.26 20:00:00",
+        "side": "sell",
+        "net": -47.16,
+        "prior_24_closed_bar_move_pips": 20.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-26T19:00:00"
+      },
+      {
+        "opened": "2024.12.31 21:00:00",
+        "side": "buy",
+        "net": -7.35,
+        "prior_24_closed_bar_move_pips": -51.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2024-12-31T20:00:00"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "count": 127,
+    "net_usd": 746.32,
+    "median_holding_hours": 8.0,
+    "mean_holding_hours": 10.98,
+    "held_over_24h": 9,
+    "direction_groups": {
+      "against_prior_move": {
+        "count": 126,
+        "net_usd": 798.23,
+        "mean_usd": 6.34,
+        "wins": 69
+      },
+      "with_prior_move": {
+        "count": 1,
+        "net_usd": -51.91,
+        "mean_usd": -51.91,
+        "wins": 0
+      }
+    },
+    "observations": [
+      {
+        "opened": "2025.01.02 14:00:00",
+        "side": "buy",
+        "net": -48.62,
+        "prior_24_closed_bar_move_pips": -78.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-02T13:00:00"
+      },
+      {
+        "opened": "2025.01.02 21:00:00",
+        "side": "buy",
+        "net": 32.74,
+        "prior_24_closed_bar_move_pips": -96.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-02T20:00:00"
+      },
+      {
+        "opened": "2025.01.06 13:00:00",
+        "side": "sell",
+        "net": -49.4,
+        "prior_24_closed_bar_move_pips": 54.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-06T12:00:00"
+      },
+      {
+        "opened": "2025.01.06 17:00:00",
+        "side": "sell",
+        "net": 10.56,
+        "prior_24_closed_bar_move_pips": 93.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-06T16:00:00"
+      },
+      {
+        "opened": "2025.01.07 14:00:00",
+        "side": "sell",
+        "net": 59.25,
+        "prior_24_closed_bar_move_pips": 57.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-07T13:00:00"
+      },
+      {
+        "opened": "2025.01.08 16:00:00",
+        "side": "buy",
+        "net": 30.34,
+        "prior_24_closed_bar_move_pips": -93.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-08T15:00:00"
+      },
+      {
+        "opened": "2025.01.10 20:00:00",
+        "side": "buy",
+        "net": -48.71,
+        "prior_24_closed_bar_move_pips": -52.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-10T19:00:00"
+      },
+      {
+        "opened": "2025.01.13 13:00:00",
+        "side": "buy",
+        "net": 32.55,
+        "prior_24_closed_bar_move_pips": -100.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-13T12:00:00"
+      },
+      {
+        "opened": "2025.01.15 17:00:00",
+        "side": "sell",
+        "net": 90.2,
+        "prior_24_closed_bar_move_pips": 59.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-15T16:00:00"
+      },
+      {
+        "opened": "2025.01.20 19:00:00",
+        "side": "sell",
+        "net": -48.86,
+        "prior_24_closed_bar_move_pips": 112.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-20T18:00:00"
+      },
+      {
+        "opened": "2025.01.24 13:00:01",
+        "side": "sell",
+        "net": -49.56,
+        "prior_24_closed_bar_move_pips": 77.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-24T12:00:00"
+      },
+      {
+        "opened": "2025.01.29 17:00:00",
+        "side": "buy",
+        "net": 51.74,
+        "prior_24_closed_bar_move_pips": -30.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-01-29T16:00:00"
+      },
+      {
+        "opened": "2025.02.03 05:00:00",
+        "side": "buy",
+        "net": 73.52,
+        "prior_24_closed_bar_move_pips": -165.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-03T04:00:00"
+      },
+      {
+        "opened": "2025.02.05 14:00:00",
+        "side": "sell",
+        "net": -54.74,
+        "prior_24_closed_bar_move_pips": 92.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-05T13:00:00"
+      },
+      {
+        "opened": "2025.02.10 02:00:00",
+        "side": "buy",
+        "net": 17.93,
+        "prior_24_closed_bar_move_pips": -75.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-10T01:00:00"
+      },
+      {
+        "opened": "2025.02.11 20:00:00",
+        "side": "sell",
+        "net": -51.34,
+        "prior_24_closed_bar_move_pips": 33.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-11T19:00:00"
+      },
+      {
+        "opened": "2025.02.11 23:00:00",
+        "side": "sell",
+        "net": -53.04,
+        "prior_24_closed_bar_move_pips": 56.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-11T22:00:00"
+      },
+      {
+        "opened": "2025.02.12 21:00:00",
+        "side": "sell",
+        "net": -47.84,
+        "prior_24_closed_bar_move_pips": 44.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-12T20:00:00"
+      },
+      {
+        "opened": "2025.02.14 19:00:00",
+        "side": "sell",
+        "net": 15.33,
+        "prior_24_closed_bar_move_pips": 69.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-14T18:00:00"
+      },
+      {
+        "opened": "2025.02.19 20:00:00",
+        "side": "buy",
+        "net": 50.73,
+        "prior_24_closed_bar_move_pips": -36.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-19T19:00:00"
+      },
+      {
+        "opened": "2025.02.20 23:00:00",
+        "side": "sell",
+        "net": 47.88,
+        "prior_24_closed_bar_move_pips": 77.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-20T22:00:00"
+      },
+      {
+        "opened": "2025.02.27 20:00:00",
+        "side": "buy",
+        "net": -48.77,
+        "prior_24_closed_bar_move_pips": -85.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-02-27T19:00:00"
+      },
+      {
+        "opened": "2025.03.03 16:00:00",
+        "side": "sell",
+        "net": -48.62,
+        "prior_24_closed_bar_move_pips": 64.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-03T15:00:00"
+      },
+      {
+        "opened": "2025.03.03 18:00:00",
+        "side": "sell",
+        "net": -49.98,
+        "prior_24_closed_bar_move_pips": 84.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-03T17:00:00"
+      },
+      {
+        "opened": "2025.03.04 13:00:00",
+        "side": "sell",
+        "net": -49.72,
+        "prior_24_closed_bar_move_pips": 69.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-04T12:00:00"
+      },
+      {
+        "opened": "2025.03.04 16:00:00",
+        "side": "sell",
+        "net": -47.6,
+        "prior_24_closed_bar_move_pips": 67.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-04T15:00:00"
+      },
+      {
+        "opened": "2025.03.05 01:00:00",
+        "side": "sell",
+        "net": -47.58,
+        "prior_24_closed_bar_move_pips": 131.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-05T00:00:00"
+      },
+      {
+        "opened": "2025.03.05 13:00:00",
+        "side": "sell",
+        "net": -49.65,
+        "prior_24_closed_bar_move_pips": 185.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-05T12:00:00"
+      },
+      {
+        "opened": "2025.03.05 19:00:00",
+        "side": "sell",
+        "net": -45.7,
+        "prior_24_closed_bar_move_pips": 233.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-05T18:00:00"
+      },
+      {
+        "opened": "2025.03.06 18:00:00",
+        "side": "sell",
+        "net": 24.12,
+        "prior_24_closed_bar_move_pips": 51.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-06T17:00:00"
+      },
+      {
+        "opened": "2025.03.07 14:00:00",
+        "side": "sell",
+        "net": -49.2,
+        "prior_24_closed_bar_move_pips": 49.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-07T13:00:00"
+      },
+      {
+        "opened": "2025.03.17 19:00:01",
+        "side": "sell",
+        "net": 25.2,
+        "prior_24_closed_bar_move_pips": 49.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-17T18:00:00"
+      },
+      {
+        "opened": "2025.03.18 13:00:00",
+        "side": "sell",
+        "net": 54.6,
+        "prior_24_closed_bar_move_pips": 26.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-18T12:00:00"
+      },
+      {
+        "opened": "2025.03.20 14:00:00",
+        "side": "buy",
+        "net": -46.62,
+        "prior_24_closed_bar_move_pips": -58.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-20T13:00:00"
+      },
+      {
+        "opened": "2025.03.20 17:00:00",
+        "side": "buy",
+        "net": 40.73,
+        "prior_24_closed_bar_move_pips": -54.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-20T16:00:00"
+      },
+      {
+        "opened": "2025.03.27 02:00:00",
+        "side": "buy",
+        "net": 63.65,
+        "prior_24_closed_bar_move_pips": -47.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-03-27T01:00:00"
+      },
+      {
+        "opened": "2025.04.02 20:00:00",
+        "side": "sell",
+        "net": -48.2,
+        "prior_24_closed_bar_move_pips": 52.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-02T19:00:00"
+      },
+      {
+        "opened": "2025.04.03 04:00:00",
+        "side": "sell",
+        "net": -45.72,
+        "prior_24_closed_bar_move_pips": 100.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-03T03:00:00"
+      },
+      {
+        "opened": "2025.04.03 11:00:00",
+        "side": "sell",
+        "net": -46.56,
+        "prior_24_closed_bar_move_pips": 179.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-03T10:00:00"
+      },
+      {
+        "opened": "2025.04.03 16:00:00",
+        "side": "sell",
+        "net": 21.07,
+        "prior_24_closed_bar_move_pips": 262.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-03T15:00:00"
+      },
+      {
+        "opened": "2025.04.09 09:00:00",
+        "side": "sell",
+        "net": 44.22,
+        "prior_24_closed_bar_move_pips": 93.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-09T08:00:00"
+      },
+      {
+        "opened": "2025.04.10 20:00:00",
+        "side": "sell",
+        "net": -45.04,
+        "prior_24_closed_bar_move_pips": 176.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-10T19:00:00"
+      },
+      {
+        "opened": "2025.04.11 13:00:00",
+        "side": "sell",
+        "net": 39.4,
+        "prior_24_closed_bar_move_pips": 326.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-11T12:00:00"
+      },
+      {
+        "opened": "2025.04.21 09:00:00",
+        "side": "sell",
+        "net": -47.04,
+        "prior_24_closed_bar_move_pips": 161.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-21T08:00:00"
+      },
+      {
+        "opened": "2025.04.23 03:00:00",
+        "side": "buy",
+        "net": 61.3,
+        "prior_24_closed_bar_move_pips": -163.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-04-23T02:00:00"
+      },
+      {
+        "opened": "2025.05.08 01:00:00",
+        "side": "buy",
+        "net": -48.48,
+        "prior_24_closed_bar_move_pips": -59.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-08T00:00:00"
+      },
+      {
+        "opened": "2025.05.08 22:00:01",
+        "side": "buy",
+        "net": 31.0,
+        "prior_24_closed_bar_move_pips": -109.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-08T21:00:00"
+      },
+      {
+        "opened": "2025.05.12 15:00:00",
+        "side": "buy",
+        "net": -9.37,
+        "prior_24_closed_bar_move_pips": -143.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-12T14:00:00"
+      },
+      {
+        "opened": "2025.05.14 14:00:00",
+        "side": "sell",
+        "net": 69.02,
+        "prior_24_closed_bar_move_pips": 126.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-14T13:00:00"
+      },
+      {
+        "opened": "2025.05.19 15:00:00",
+        "side": "sell",
+        "net": 57.92,
+        "prior_24_closed_bar_move_pips": 78.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-19T14:00:00"
+      },
+      {
+        "opened": "2025.05.21 08:00:00",
+        "side": "sell",
+        "net": -48.53,
+        "prior_24_closed_bar_move_pips": 86.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-21T07:00:00"
+      },
+      {
+        "opened": "2025.05.26 07:00:00",
+        "side": "sell",
+        "net": 58.9,
+        "prior_24_closed_bar_move_pips": 100.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-26T06:00:00"
+      },
+      {
+        "opened": "2025.05.28 07:00:00",
+        "side": "buy",
+        "net": 56.16,
+        "prior_24_closed_bar_move_pips": -86.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-28T06:00:00"
+      },
+      {
+        "opened": "2025.05.29 05:00:00",
+        "side": "buy",
+        "net": 36.32,
+        "prior_24_closed_bar_move_pips": -65.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-29T04:00:00"
+      },
+      {
+        "opened": "2025.05.29 20:00:00",
+        "side": "sell",
+        "net": 33.46,
+        "prior_24_closed_bar_move_pips": 77.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-05-29T19:00:00"
+      },
+      {
+        "opened": "2025.06.02 14:00:00",
+        "side": "sell",
+        "net": -49.4,
+        "prior_24_closed_bar_move_pips": 87.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-02T13:00:00"
+      },
+      {
+        "opened": "2025.06.11 21:00:00",
+        "side": "sell",
+        "net": -51.48,
+        "prior_24_closed_bar_move_pips": 74.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-11T20:00:00"
+      },
+      {
+        "opened": "2025.06.12 17:00:00",
+        "side": "sell",
+        "net": 29.76,
+        "prior_24_closed_bar_move_pips": 114.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-12T16:00:00"
+      },
+      {
+        "opened": "2025.06.18 00:00:34",
+        "side": "buy",
+        "net": 30.3,
+        "prior_24_closed_bar_move_pips": -78.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-17T23:00:00"
+      },
+      {
+        "opened": "2025.06.24 00:00:00",
+        "side": "sell",
+        "net": -47.32,
+        "prior_24_closed_bar_move_pips": 51.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-23T23:00:00"
+      },
+      {
+        "opened": "2025.06.26 04:00:00",
+        "side": "sell",
+        "net": -51.26,
+        "prior_24_closed_bar_move_pips": 57.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-06-26T03:00:00"
+      },
+      {
+        "opened": "2025.07.03 17:00:00",
+        "side": "buy",
+        "net": -47.12,
+        "prior_24_closed_bar_move_pips": -14.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-03T16:00:00"
+      },
+      {
+        "opened": "2025.07.07 21:00:00",
+        "side": "buy",
+        "net": 49.55,
+        "prior_24_closed_bar_move_pips": -68.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-07T20:00:00"
+      },
+      {
+        "opened": "2025.07.10 19:00:00",
+        "side": "buy",
+        "net": -48.43,
+        "prior_24_closed_bar_move_pips": -18.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-10T18:00:00"
+      },
+      {
+        "opened": "2025.07.15 22:00:19",
+        "side": "buy",
+        "net": 28.31,
+        "prior_24_closed_bar_move_pips": -67.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-15T21:00:00"
+      },
+      {
+        "opened": "2025.07.16 18:00:00",
+        "side": "buy",
+        "net": 70.0,
+        "prior_24_closed_bar_move_pips": -25.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-16T17:00:00"
+      },
+      {
+        "opened": "2025.07.18 18:00:00",
+        "side": "sell",
+        "net": 47.06,
+        "prior_24_closed_bar_move_pips": 59.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-18T17:00:00"
+      },
+      {
+        "opened": "2025.07.21 20:00:00",
+        "side": "sell",
+        "net": 28.98,
+        "prior_24_closed_bar_move_pips": 71.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-21T19:00:00"
+      },
+      {
+        "opened": "2025.07.22 21:00:00",
+        "side": "sell",
+        "net": 26.6,
+        "prior_24_closed_bar_move_pips": 55.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-22T20:00:00"
+      },
+      {
+        "opened": "2025.07.24 00:00:00",
+        "side": "sell",
+        "net": 12.6,
+        "prior_24_closed_bar_move_pips": 13.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-23T23:00:00"
+      },
+      {
+        "opened": "2025.07.28 16:00:00",
+        "side": "buy",
+        "net": -47.77,
+        "prior_24_closed_bar_move_pips": -60.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-28T15:00:00"
+      },
+      {
+        "opened": "2025.07.29 11:00:00",
+        "side": "buy",
+        "net": -47.96,
+        "prior_24_closed_bar_move_pips": -120.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-29T10:00:00"
+      },
+      {
+        "opened": "2025.07.29 17:00:00",
+        "side": "buy",
+        "net": 29.44,
+        "prior_24_closed_bar_move_pips": -88.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-29T16:00:00"
+      },
+      {
+        "opened": "2025.07.30 20:00:00",
+        "side": "buy",
+        "net": -47.68,
+        "prior_24_closed_bar_move_pips": -67.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-30T19:00:00"
+      },
+      {
+        "opened": "2025.07.30 23:00:00",
+        "side": "buy",
+        "net": 43.8,
+        "prior_24_closed_bar_move_pips": -126.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-07-30T22:00:00"
+      },
+      {
+        "opened": "2025.08.01 19:00:00",
+        "side": "sell",
+        "net": -10.1,
+        "prior_24_closed_bar_move_pips": 124.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-01T18:00:00"
+      },
+      {
+        "opened": "2025.08.06 18:00:00",
+        "side": "sell",
+        "net": -48.62,
+        "prior_24_closed_bar_move_pips": 62.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-06T17:00:00"
+      },
+      {
+        "opened": "2025.08.06 20:00:00",
+        "side": "sell",
+        "net": -46.93,
+        "prior_24_closed_bar_move_pips": 51.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-06T19:00:00"
+      },
+      {
+        "opened": "2025.08.06 23:00:05",
+        "side": "sell",
+        "net": -49.5,
+        "prior_24_closed_bar_move_pips": 82.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-06T22:00:00"
+      },
+      {
+        "opened": "2025.08.07 12:00:00",
+        "side": "sell",
+        "net": 100.71,
+        "prior_24_closed_bar_move_pips": 107.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-07T11:00:00"
+      },
+      {
+        "opened": "2025.08.11 19:00:00",
+        "side": "buy",
+        "net": 32.63,
+        "prior_24_closed_bar_move_pips": -53.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-11T18:00:00"
+      },
+      {
+        "opened": "2025.08.12 21:00:00",
+        "side": "sell",
+        "net": -48.15,
+        "prior_24_closed_bar_move_pips": 62.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-12T20:00:00"
+      },
+      {
+        "opened": "2025.08.13 14:00:00",
+        "side": "sell",
+        "net": 45.82,
+        "prior_24_closed_bar_move_pips": 106.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-13T13:00:00"
+      },
+      {
+        "opened": "2025.08.15 19:00:00",
+        "side": "sell",
+        "net": 24.3,
+        "prior_24_closed_bar_move_pips": 63.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-15T18:00:00"
+      },
+      {
+        "opened": "2025.08.22 22:00:00",
+        "side": "sell",
+        "net": 36.0,
+        "prior_24_closed_bar_move_pips": 111.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-22T21:00:00"
+      },
+      {
+        "opened": "2025.08.26 00:01:29",
+        "side": "buy",
+        "net": 40.66,
+        "prior_24_closed_bar_move_pips": -102.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-25T23:00:00"
+      },
+      {
+        "opened": "2025.08.27 15:00:00",
+        "side": "buy",
+        "net": 137.7,
+        "prior_24_closed_bar_move_pips": -67.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-27T14:00:00"
+      },
+      {
+        "opened": "2025.08.28 21:00:00",
+        "side": "sell",
+        "net": 60.72,
+        "prior_24_closed_bar_move_pips": 50.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-08-28T20:00:00"
+      },
+      {
+        "opened": "2025.09.01 13:00:00",
+        "side": "sell",
+        "net": 51.8,
+        "prior_24_closed_bar_move_pips": 46.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-01T12:00:00"
+      },
+      {
+        "opened": "2025.09.02 15:00:00",
+        "side": "buy",
+        "net": -53.76,
+        "prior_24_closed_bar_move_pips": -67.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-02T14:00:00"
+      },
+      {
+        "opened": "2025.09.02 17:00:00",
+        "side": "buy",
+        "net": -50.19,
+        "prior_24_closed_bar_move_pips": -58.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-02T16:00:00"
+      },
+      {
+        "opened": "2025.09.05 20:00:00",
+        "side": "sell",
+        "net": 51.68,
+        "prior_24_closed_bar_move_pips": 99.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-05T19:00:00"
+      },
+      {
+        "opened": "2025.09.15 17:00:00",
+        "side": "sell",
+        "net": -50.4,
+        "prior_24_closed_bar_move_pips": 45.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-15T16:00:00"
+      },
+      {
+        "opened": "2025.09.16 16:00:00",
+        "side": "sell",
+        "net": -50.0,
+        "prior_24_closed_bar_move_pips": 35.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-16T15:00:00"
+      },
+      {
+        "opened": "2025.09.16 21:00:01",
+        "side": "sell",
+        "net": 45.0,
+        "prior_24_closed_bar_move_pips": 95.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-16T20:00:00"
+      },
+      {
+        "opened": "2025.09.19 17:00:00",
+        "side": "buy",
+        "net": -50.55,
+        "prior_24_closed_bar_move_pips": -9.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-19T16:00:00"
+      },
+      {
+        "opened": "2025.09.24 17:00:00",
+        "side": "buy",
+        "net": 30.22,
+        "prior_24_closed_bar_move_pips": -61.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-24T16:00:00"
+      },
+      {
+        "opened": "2025.09.25 22:00:01",
+        "side": "buy",
+        "net": 46.8,
+        "prior_24_closed_bar_move_pips": -83.9,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-25T21:00:00"
+      },
+      {
+        "opened": "2025.09.29 17:00:00",
+        "side": "sell",
+        "net": 43.01,
+        "prior_24_closed_bar_move_pips": 57.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-09-29T16:00:00"
+      },
+      {
+        "opened": "2025.10.02 20:00:00",
+        "side": "buy",
+        "net": 25.81,
+        "prior_24_closed_bar_move_pips": -8.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-02T19:00:00"
+      },
+      {
+        "opened": "2025.10.06 14:00:00",
+        "side": "buy",
+        "net": 100.13,
+        "prior_24_closed_bar_move_pips": -73.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-06T13:00:00"
+      },
+      {
+        "opened": "2025.10.07 14:00:00",
+        "side": "buy",
+        "net": -51.91,
+        "prior_24_closed_bar_move_pips": 10.9,
+        "group": "with_prior_move",
+        "last_closed_bar": "2025-10-07T13:00:00"
+      },
+      {
+        "opened": "2025.10.08 09:00:00",
+        "side": "buy",
+        "net": -50.82,
+        "prior_24_closed_bar_move_pips": -74.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-08T08:00:00"
+      },
+      {
+        "opened": "2025.10.09 21:00:00",
+        "side": "buy",
+        "net": 33.88,
+        "prior_24_closed_bar_move_pips": -47.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-09T20:00:00"
+      },
+      {
+        "opened": "2025.10.16 06:00:00",
+        "side": "sell",
+        "net": -51.25,
+        "prior_24_closed_bar_move_pips": 43.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-16T05:00:00"
+      },
+      {
+        "opened": "2025.10.21 16:00:00",
+        "side": "buy",
+        "net": -5.52,
+        "prior_24_closed_bar_move_pips": -42.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-21T15:00:00"
+      },
+      {
+        "opened": "2025.10.22 17:00:00",
+        "side": "buy",
+        "net": 54.06,
+        "prior_24_closed_bar_move_pips": -17.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-22T16:00:00"
+      },
+      {
+        "opened": "2025.10.28 08:00:00",
+        "side": "sell",
+        "net": 93.89,
+        "prior_24_closed_bar_move_pips": 37.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-28T07:00:00"
+      },
+      {
+        "opened": "2025.10.30 16:00:00",
+        "side": "buy",
+        "net": -17.61,
+        "prior_24_closed_bar_move_pips": -57.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-30T15:00:00"
+      },
+      {
+        "opened": "2025.10.31 18:00:00",
+        "side": "buy",
+        "net": -7.46,
+        "prior_24_closed_bar_move_pips": -23.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-10-31T17:00:00"
+      },
+      {
+        "opened": "2025.11.04 18:00:00",
+        "side": "buy",
+        "net": -7.72,
+        "prior_24_closed_bar_move_pips": -33.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-04T17:00:00"
+      },
+      {
+        "opened": "2025.11.06 17:00:00",
+        "side": "sell",
+        "net": -49.28,
+        "prior_24_closed_bar_move_pips": 33.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-06T16:00:00"
+      },
+      {
+        "opened": "2025.11.07 20:00:00",
+        "side": "sell",
+        "net": 111.6,
+        "prior_24_closed_bar_move_pips": 39.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-07T19:00:00"
+      },
+      {
+        "opened": "2025.11.11 18:00:00",
+        "side": "sell",
+        "net": 54.52,
+        "prior_24_closed_bar_move_pips": 49.1,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-11T17:00:00"
+      },
+      {
+        "opened": "2025.11.13 12:00:00",
+        "side": "sell",
+        "net": -52.39,
+        "prior_24_closed_bar_move_pips": 46.6,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-13T11:00:00"
+      },
+      {
+        "opened": "2025.11.13 20:00:01",
+        "side": "sell",
+        "net": 39.6,
+        "prior_24_closed_bar_move_pips": 57.5,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-13T19:00:00"
+      },
+      {
+        "opened": "2025.11.19 23:00:00",
+        "side": "buy",
+        "net": -51.5,
+        "prior_24_closed_bar_move_pips": -54.3,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-19T22:00:00"
+      },
+      {
+        "opened": "2025.11.25 21:00:00",
+        "side": "sell",
+        "net": 14.4,
+        "prior_24_closed_bar_move_pips": 51.8,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-25T20:00:00"
+      },
+      {
+        "opened": "2025.11.28 14:00:00",
+        "side": "buy",
+        "net": 50.1,
+        "prior_24_closed_bar_move_pips": -18.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-11-28T13:00:00"
+      },
+      {
+        "opened": "2025.12.01 17:00:00",
+        "side": "sell",
+        "net": 66.42,
+        "prior_24_closed_bar_move_pips": 47.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-01T16:00:00"
+      },
+      {
+        "opened": "2025.12.11 01:00:00",
+        "side": "sell",
+        "net": -51.29,
+        "prior_24_closed_bar_move_pips": 67.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-11T00:00:00"
+      },
+      {
+        "opened": "2025.12.11 20:00:00",
+        "side": "sell",
+        "net": 58.0,
+        "prior_24_closed_bar_move_pips": 96.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-11T19:00:00"
+      },
+      {
+        "opened": "2025.12.16 18:00:00",
+        "side": "sell",
+        "net": 37.62,
+        "prior_24_closed_bar_move_pips": 7.2,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-16T17:00:00"
+      },
+      {
+        "opened": "2025.12.17 10:00:00",
+        "side": "buy",
+        "net": 83.08,
+        "prior_24_closed_bar_move_pips": -38.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-17T09:00:00"
+      },
+      {
+        "opened": "2025.12.22 19:00:00",
+        "side": "sell",
+        "net": -53.12,
+        "prior_24_closed_bar_move_pips": 28.7,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-22T18:00:00"
+      },
+      {
+        "opened": "2025.12.23 14:00:00",
+        "side": "sell",
+        "net": 116.16,
+        "prior_24_closed_bar_move_pips": 62.4,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-23T13:00:00"
+      },
+      {
+        "opened": "2025.12.31 12:00:00",
+        "side": "buy",
+        "net": 54.74,
+        "prior_24_closed_bar_move_pips": -34.0,
+        "group": "against_prior_move",
+        "last_closed_bar": "2025-12-31T11:00:00"
+      }
+    ]
+  }
+]

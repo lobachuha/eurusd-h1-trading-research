@@ -1,0 +1,96 @@
+{
+  "records_count": 15,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_STUDY signals=75 orders=75 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_STUDY signals=74 orders=74 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_STUDY signals=1 orders=1 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=87 orders=87 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=92 orders=92 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=87 orders=87 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=92 orders=92 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=0 orders=0 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=0 orders=0 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_STUDY signals=292 orders=291 rejected=1 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=273 orders=273 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=277 orders=277 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_STUDY signals=75 orders=75 rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_STUDY signals=90 orders=90 rejected=0 range_exits=3"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_STUDY signals=94 orders=94 rejected=0 range_exits=2"
+    }
+  ]
+}

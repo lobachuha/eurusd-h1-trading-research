@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-08",
+  "study": "MACD trend entry variants",
+  "runs": [
+    {
+      "name": "trend_entry_baseline",
+      "year": 2023,
+      "run_id": "7705934295180613114",
+      "valid": true,
+      "profit": 899.43,
+      "pf": 1.3951,
+      "trades": 75,
+      "equity_dd_pct": 4.6
+    },
+    {
+      "name": "trend_h4_confirm",
+      "year": 2023,
+      "run_id": "7705934322270630978",
+      "valid": true,
+      "profit": 720.84,
+      "pf": 1.3773,
+      "trades": 65,
+      "equity_dd_pct": 4.76
+    },
+    {
+      "name": "trend_pullback",
+      "year": 2023,
+      "run_id": "7705934335874791811",
+      "valid": true,
+      "profit": 469.72,
+      "pf": 1.4085,
+      "trades": 40,
+      "equity_dd_pct": 2.88
+    },
+    {
+      "name": "trend_h4_confirm",
+      "year": 2024,
+      "run_id": "7705934470765971226",
+      "valid": true,
+      "profit": -52.79,
+      "pf": 0.9751,
+      "trades": 65,
+      "equity_dd_pct": 4.69
+    },
+    {
+      "name": "trend_h4_confirm",
+      "year": 2025,
+      "run_id": "7705934490458896386",
+      "valid": true,
+      "profit": -722.53,
+      "pf": 0.6734,
+      "trades": 63,
+      "equity_dd_pct": 10.19
+    },
+    {
+      "name": "trend_pullback",
+      "year": 2024,
+      "run_id": "7705934508336015444",
+      "valid": true,
+      "profit": -158.87,
+      "pf": 0.8827,
+      "trades": 42,
+      "equity_dd_pct": 6.52
+    },
+    {
+      "name": "trend_pullback",
+      "year": 2025,
+      "run_id": "7705934528961067311",
+      "valid": true,
+      "profit": -372.41,
+      "pf": 0.7562,
+      "trades": 44,
+      "equity_dd_pct": 6.29
+    }
+  ],
+  "candidate_results": [
+    {
+      "variant": "trend_h4_confirm",
+      "years": [
+        {
+          "year": 2023,
+          "run_id": "7705934322270630978",
+          "profit": 720.84,
+          "pf": 1.3773,
+          "trades": 65,
+          "equity_dd_pct": 4.76
+        },
+        {
+          "year": 2024,
+          "run_id": "7705934470765971226",
+          "profit": -52.79,
+          "pf": 0.9751,
+          "trades": 65,
+          "equity_dd_pct": 4.69
+        },
+        {
+          "year": 2025,
+          "run_id": "7705934490458896386",
+          "profit": -722.53,
+          "pf": 0.6734,
+          "trades": 63,
+          "equity_dd_pct": 10.19
+        }
+      ],
+      "total_pnl": -54.48,
+      "pooled_pf": 0.9913,
+      "max_annual_dd_pct": 10.19,
+      "profitable_years": 1,
+      "gate": {
+        "total_pnl_gt_zero": false,
+        "pooled_pf_gt_one": false,
+        "annual_equity_dd_le_10": false,
+        "positive_years_at_least_two": false
+      },
+      "candidate": false
+    },
+    {
+      "variant": "trend_pullback",
+      "years": [
+        {
+          "year": 2023,
+          "run_id": "7705934335874791811",
+          "profit": 469.72,
+          "pf": 1.4085,
+          "trades": 40,
+          "equity_dd_pct": 2.88
+        },
+        {
+          "year": 2024,
+          "run_id": "7705934508336015444",
+          "profit": -158.87,
+          "pf": 0.8827,
+          "trades": 42,
+          "equity_dd_pct": 6.52
+        },
+        {
+          "year": 2025,
+          "run_id": "7705934528961067311",
+          "profit": -372.41,
+          "pf": 0.7562,
+          "trades": 44,
+          "equity_dd_pct": 6.29
+        }
+      ],
+      "total_pnl": -61.56,
+      "pooled_pf": 0.9847,
+      "max_annual_dd_pct": 6.52,
+      "profitable_years": 1,
+      "gate": {
+        "total_pnl_gt_zero": false,
+        "pooled_pf_gt_one": false,
+        "annual_equity_dd_le_10": true,
+        "positive_years_at_least_two": false
+      },
+      "candidate": false
+    }
+  ],
+  "all_runs_valid": true,
+  "baseline_control": {
+    "run_id": "7705934295180613114",
+    "matches_previous_2023_baseline": true
+  },
+  "holdout_2026": "not run: no variant passed the existing development gate",
+  "commission_study": "omitted at user request; no $7/lot estimate applied",
+  "tick_quality_logs": "stored in macd_trend_entry_journal_* files",
+  "input_snapshots": [
+    "macd_trend_entry_inputs/HybridMACD_C1_Hybrid.set",
+    "macd_trend_entry_inputs/HybridMACD_TrendH4.set",
+    "macd_trend_entry_inputs/HybridMACD_TrendPullback.set"
+  ],
+  "tester_config_snapshots": [
+    "macd_trend_entry_tester_configs/HybridMACD_2023.ini",
+    "macd_trend_entry_tester_configs/HybridMACD_2024.ini",
+    "macd_trend_entry_tester_configs/HybridMACD_2025.ini"
+  ],
+  "tick_data_quality": {
+    "real_ticks_begin": "2023-01-02 00:00:00",
+    "2023_missing_tick_minutes": "No missing-minute warning appeared in the queried test windows.",
+    "2024_missing_tick_minutes": "No missing-minute warning appeared in the queried test windows.",
+    "2025_missing_tick_minutes": 599,
+    "2025_total_minute_bars": 370639,
+    "2025_missing_percent": 0.1616,
+    "basis": "Tester journal records real-tick mode and generation fallback; percentage is missing minute bars, not the fraction of generated tick events."
+  }
+}

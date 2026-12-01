@@ -1,0 +1,96 @@
+{
+  "records_count": 15,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2026.11.08 23:02:22.317",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=0 trend_signals=74 trend_orders=74 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:17.202",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=1 variant=0 trend_signals=74 trend_orders=74 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:03:19.729",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=2 variant=0 trend_signals=0 trend_orders=0 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:16.483",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=0 trend_signals=87 trend_orders=87 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:20.953",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=0 trend_signals=92 trend_orders=92 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:25.484",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=1 variant=0 trend_signals=87 trend_orders=87 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:29.826",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=1 variant=0 trend_signals=92 trend_orders=92 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:33.850",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=2 variant=0 trend_signals=0 trend_orders=0 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:37.255",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=2 variant=0 trend_signals=0 trend_orders=0 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:42.542",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=1 trend_signals=291 trend_orders=290 trend_rejected=1 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:48.238",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=1 trend_signals=273 trend_orders=273 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:54.139",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=1 trend_signals=277 trend_orders=277 trend_rejected=0 range_signals=0 range_orders=0 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:04:58.705",
+      "source": "Core 1",
+      "message": "2023.12.29 23:58:43   MACD_BRANCH_ENTRIES mode=0 variant=2 trend_signals=74 trend_orders=74 trend_rejected=0 range_signals=1 range_orders=1 range_rejected=0 range_exits=0"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:03.333",
+      "source": "Core 1",
+      "message": "2024.12.31 23:59:58   MACD_BRANCH_ENTRIES mode=0 variant=2 trend_signals=87 trend_orders=87 trend_rejected=0 range_signals=3 range_orders=3 range_rejected=0 range_exits=3"
+    },
+    {
+      "code": 0,
+      "time": "2026.11.08 23:05:07.665",
+      "source": "Core 1",
+      "message": "2025.12.31 23:59:00   MACD_BRANCH_ENTRIES mode=0 variant=2 trend_signals=92 trend_orders=92 trend_rejected=0 range_signals=2 range_orders=2 range_rejected=0 range_exits=2"
+    }
+  ]
+}
